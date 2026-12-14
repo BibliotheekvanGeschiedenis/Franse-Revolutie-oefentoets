@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oefenen: de Franse Revolutie</title>
+<meta name="claude:search" content="Overhoringsapp voor geschiedenis over de Franse Revolutie, per paragraaf (2.3 oorzaken, 2.4 van Bastille tot Terreur, 2.5 Napoleon). Leerlingen beantwoorden kennisvragen (invulvragen, opvolgvragen, vroeger/later) en inzichtvragen (waarom, oorzaak-gevolg, stellingen, indelen) en krijgen daarna per alinea met paginanummer te zien wat ze beheersen en wat ze beter moeten leren. Sobere vormgeving in blauw, wit en rood.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1325);--ink:light-dark(#14213d,#eef1f8);--mute:light-dark(#5a6378,#a8b0c4);--blue:#1f3a93;--red:#c8102e;--panel:light-dark(#eef1f8,#16203a);--line:light-dark(#d5dbe8,#2a3656);--ok:light-dark(#11804a,#4fd18b);--mid:light-dark(#b85c00,#f0a24b);--bad:light-dark(#c8102e,#ff6b7f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.1;margin:0}
+button,input{font:inherit}
+button{cursor:pointer;min-height:44px;border-radius:8px;border:2px solid var(--blue);background:var(--blue);color:#fff;padding:8px 18px;font-weight:700}
+button.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button:disabled{opacity:.55;cursor:default}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--blue);color:#fff;border-bottom:8px solid var(--red);position:relative}
+header::before{content:"";position:absolute;inset:0 auto 0 0;width:10px;background:linear-gradient(#1f3a93 0 33%,#fff 0 66%,#c8102e 0)}
+header .wrap{padding-top:26px;padding-bottom:22px}
+header h1{font-size:clamp(32px,6vw,50px);cursor:pointer}
+header p{margin:6px 0 0;opacity:.9}
+</style>
+<header><div class="wrap"><h1 id="home-link">De Franse Revolutie</h1><p>Oefenen per paragraaf · §2.3 Oorzaken · §2.4 Van Bastille tot Terreur · §2.5 Napoleon</p></div></header>
+
+<style>
+main{padding:26px 0 60px}
+.lead{color:var(--mute);margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin-bottom:24px}
+.pc{text-align:left;background:var(--panel);color:var(--ink);border:2px solid var(--line);padding:16px;border-radius:12px;display:flex;flex-direction:column;gap:4px;font-weight:400}
+.pc b{font-family:Georgia,"Times New Roman",serif;font-size:22px}
+.pc small{color:var(--mute)}
+.pc[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.meter{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:6px}
+.meter i{display:block;height:100%;background:var(--ok)}
+.opts{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-bottom:22px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+legend{font-weight:700;padding:0 6px}
+label.ch{display:flex;gap:10px;align-items:center;min-height:40px}
+label.ch input{width:20px;height:20px;accent-color:var(--blue)}
+.name{width:100%;font-size:16px;padding:10px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+details.prog{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+details.prog summary{cursor:pointer;font-weight:700;min-height:40px}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) 90px 56px;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.prow span:last-child{text-align:right;color:var(--mute)}
+</style>
+<main><div class="wrap" id="app"></div></main>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px;color:var(--mute);font-size:15px}
+.bar{height:10px;background:var(--panel);border-radius:5px;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;background:var(--red);transition:width .3s}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:#fff;background:var(--blue);border-radius:20px;padding:3px 12px;margin-bottom:12px}
+.tag.chain{background:#6b3fa0}.tag.chrono{background:var(--red)}
+.qtext{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:clamp(20px,3.2vw,25px);font-weight:600;line-height:1.35;margin:0 0 16px}
+.gap{display:inline-block;min-width:4em;border-bottom:3px solid var(--red);margin:0 3px}
+.step{border-left:4px solid var(--line);padding:4px 0 4px 16px;margin-bottom:18px}
+.step.cur{border-color:var(--blue)}
+.stepn{font-size:14px;color:var(--mute);font-weight:700;margin-bottom:4px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ans{flex:1 1 220px;font-size:18px;padding:10px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.mc{display:grid;gap:8px}
+.mc button{background:var(--panel);color:var(--ink);border-color:var(--line);text-align:left;font-weight:600}
+.mc button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--bg))}
+.mc button.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 16%,var(--bg))}
+.fb{margin-top:12px;padding:12px 14px;border-radius:10px;background:var(--panel);border-left:5px solid var(--mute)}
+.fb.ok{border-color:var(--ok)}.fb.mid{border-color:var(--mid)}.fb.bad{border-color:var(--bad)}
+.fb strong{display:block}
+.fb .src{font-size:14px;color:var(--mute);margin-top:6px}
+.ev{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:12px 16px;font-weight:600;margin-bottom:12px}
+.ev.ref{border-color:var(--blue)}
+.vl{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px}
+.seqsrc{display:grid;gap:8px;margin-bottom:14px}
+.seqsrc button{background:var(--panel);color:var(--ink);border-color:var(--line);text-align:left;font-weight:600}
+.seqsrc button.used{opacity:.35}
+ol.seq{margin:0 0 14px;padding-left:28px;min-height:30px}
+ol.seq li{margin:6px 0;padding:8px 12px;border:2px dashed var(--blue);border-radius:8px;cursor:pointer}
+ol.seq li.right{border:2px solid var(--ok)}ol.seq li.wrong{border:2px solid var(--bad)}
+.tag.ins{background:#6b3fa0}
+.mc.tf{grid-template-columns:1fr 1fr;max-width:420px}
+.srt{display:grid;gap:10px;margin-bottom:14px}
+.sr{border:2px solid var(--line);border-radius:10px;padding:10px 12px}
+.sr.right{border-color:var(--ok)}.sr.wrong{border-color:var(--bad)}
+.st{font-weight:600;margin-bottom:8px}
+.sc{display:flex;flex-wrap:wrap;gap:6px}
+.sc button{background:var(--panel);color:var(--ink);border-color:var(--line);font-weight:600;padding:6px 12px;font-size:15px}
+.sc button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.sf{color:var(--bad);font-weight:700;font-size:15px;margin-top:6px}.sf:empty{display:none}
+.kt{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--blue);border-radius:10px;padding:1px 8px;margin-right:6px;vertical-align:1px}.kt.inzicht{background:#6b3fa0}
+.kb{display:grid;grid-template-columns:70px minmax(0,1fr) 60px;gap:10px;align-items:center;margin-top:6px;font-size:15px}.kb b{text-align:right}.kb .meter{margin:0}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-bottom:24px}
+.md{text-align:left;background:var(--panel);color:var(--ink);border:2px solid var(--line);border-top:8px solid var(--blue);padding:16px;border-radius:12px;display:flex;flex-direction:column;gap:6px;font-weight:400}
+.md.inzicht{border-top-color:#6b3fa0}.md.mix{border-top-color:var(--red)}
+.md b{font-family:Georgia,"Times New Roman",serif;font-size:21px}
+.md small{color:var(--mute);font-style:italic}
+.md[aria-pressed=true]{border-color:var(--ink);border-top-color:inherit;box-shadow:inset 0 0 0 1px var(--ink)}
+.md.kennis[aria-pressed=true]{border-top-color:var(--blue)}.md.inzicht[aria-pressed=true]{border-top-color:#6b3fa0}.md.mix[aria-pressed=true]{border-top-color:var(--red)}
+.hint{margin:-4px 0 14px;color:var(--mute);font-size:15px}
+.next{margin-top:18px}
+</style>
+
+<style>
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;background:var(--panel);border-radius:14px;padding:18px;margin-bottom:22px}
+.score .big{font-family:Georgia,"Times New Roman",serif;font-size:52px;line-height:1;color:var(--blue)}
+:root[data-theme=dark] .score .big{color:#9fb4ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .score .big{color:#9fb4ff}}
+.sumbar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin-top:8px;background:var(--line)}
+.sumbar i{display:block;height:100%}
+.grp{margin:26px 0 10px;font-size:26px}
+.grp small{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;color:var(--mute);font-weight:400;display:block;margin-top:4px}
+.al{border:2px solid var(--line);border-left-width:8px;border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.al.bad{border-left-color:var(--bad)}.al.mid{border-left-color:var(--mid)}.al.ok{border-left-color:var(--ok)}.al.none{border-left-color:var(--line)}
+.al h3{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:19px;font-weight:700}
+.al .meta{color:var(--mute);font-size:15px;margin:2px 0 8px}
+.al .why{margin:0 0 8px}
+.al ul{margin:6px 0 0;padding-left:20px;font-size:15px}
+.al li{margin:6px 0}
+.al .pct{float:right;font-weight:700;margin-left:10px}
+.mini{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.mini span:last-child{font-weight:700;color:var(--ok)}
+.mini small{grid-column:1/-1;color:var(--mute);font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+</style>
+
+<script>
+{
+/* ============ STOF: paragrafen en alinea's (makkelijk aan te passen) ============ */
+const PARS=[
+ {id:"2.3",t:"Oorzaken van de Franse Revolutie",blz:"blz. 38–39"},
+ {id:"2.4",t:"Het verloop van de Franse Revolutie: van Bastille tot Terreur",blz:"blz. 40–43"},
+ {id:"2.5",t:"Napoleon, de nieuwe heerser van Frankrijk",blz:"blz. 44–45"}
+];
+const AL={
+ a23_1:{p:"2.3",t:"Inleiding: het Oude Regime",blz:"38",why:"Hier staan de kenmerken van het Oude Regime en de drie standen. Die begrippen heb je nodig om alle oorzaken van de revolutie te begrijpen."},
+ a23_2:{p:"2.3",t:"Grote economische problemen leiden tot bijeenroepen van de Staten-Generaal",blz:"38",why:"Dit is de directe aanleiding van de revolutie. Je moet de stappen kunnen vertellen: lege schatkist en slechte oogst → belasting voor de edelen → protest → Staten-Generaal → Cahiers."},
+ a23_3:{p:"2.3",t:"Voorrechten van de geestelijkheid",blz:"38",why:"De eerste van de zes dieper liggende oorzaken. Ken de percentages en de voorrechten van de Kerk."},
+ a23_4:{p:"2.3",t:"De voorrechten van de adel",blz:"39",why:"Tweede oorzaak: een kleine groep met veel land en bijna geen belasting. Ken de cijfers en welke functies edelen kregen."},
+ a23_5:{p:"2.3",t:"De klachten van de boeren",blz:"39",why:"Derde oorzaak: ken de wensen van de boeren en de middeleeuwse verplichtingen aan de adel."},
+ a23_6:{p:"2.3",t:"De klachten van de stedelijke bevolking",blz:"39",why:"Vierde oorzaak: maak onderscheid tussen de klachten van de werklieden en die van de bourgeoisie."},
+ a23_7:{p:"2.3",t:"Het land wordt slecht bestuurd",blz:"39",why:"Vijfde oorzaak: waarom werkte het bestuur slecht? Denk aan koopbare functies en de koning die als enige de macht had."},
+ a23_8:{p:"2.3",t:"De invloed van de Verlichting",blz:"39",why:"Zesde oorzaak: ken het begrip censuur, de ideeën van de verlichters en hoe zij de censuur ontweken."},
+ a24_c1:{p:"2.4",t:"De Derde Stand roept zichzelf uit tot Nationale Vergadering",blz:"40",why:"Hier begint de revolutie echt. Ken de ruzie over het stemmen (per stand of per persoon), de kaatsbaan en hoe de strijd veranderde: nu de Derde Stand tegen koning en adel."},
+ a24_c2:{p:"2.4",t:"Arme Parijzenaars bestormen de Bastille, 14 juli 1789",blz:"40",why:"Een van de bekendste gebeurtenissen van de revolutie. Ken de datum, de reden en de gevolgen (14 juli is nog steeds de nationale feestdag)."},
+ a24_c3:{p:"2.4",t:"De boeren komen in opstand",blz:"41",why:"Ken de oorzaak van de boerenopstand en het besluit van 4 op 5 augustus 1789: de adel moest afstand doen van zijn voorrechten."},
+ a24_1:{p:"2.4",t:"De Nationale Vergadering gaat verder met hervormen (1789–1791)",blz:"41–42",why:"Ken de Verklaring van de Rechten van de Mens en de Burger, de grondwet van 1791 en wat er veranderde, en wie er voordeel van had en wie niet."},
+ a24_c4:{p:"2.4",t:"Beroemd document: De Verklaring van de Rechten van de Mens",blz:"41",why:"Ken het verschil tussen mensenrechten en grondrechten, de belangrijkste artikelen en wat er later met de rechten gebeurde (vrouwen, nieuwe rechten)."},
+ a24_2:{p:"2.4",t:"Frankrijk in oorlog met andere landen",blz:"42",why:"Een verhaal met veel jaartallen: vlucht van de koning, oorlog, republiek en de terechtstelling van Lodewijk XVI."},
+ a24_3:{p:"2.4",t:"Radicalen grijpen de macht – Grote verdeeldheid onder de revolutionairen",blz:"42",why:"Ken het verschil tussen reactionairen, gematigden en radicalen, en wie hen steunde."},
+ a24_4:{p:"2.4",t:"Radicalen veroveren de meerderheid in de Nationale Vergadering",blz:"42",why:"Hoe kwamen Robespierre en de radicalen in juni 1793 aan de macht?"},
+ a24_5:{p:"2.4",t:"Radicalen beginnen de Terreur",blz:"43",why:"Ken het begrip Terreur, de aantallen slachtoffers en hoe de 'rechtspraak' verliep."},
+ a24_6:{p:"2.4",t:"Radicalen organiseren bestuur en leger in Frankrijk beter",blz:"43",why:"Waarom kregen de radicalen steun? Ken de algemene dienstplicht en de veranderingen in het leger."},
+ a24_7:{p:"2.4",t:"Buitenlandse vijanden worden verslagen",blz:"43",why:"Korte alinea met feiten die vaak gevraagd worden, zoals de Marseillaise (1792 en 1795)."},
+ a24_8:{p:"2.4",t:"Het einde van de Terreur",blz:"43",why:"Waarom en hoe kwam er in juli 1794 een einde aan de Terreur?"},
+ a25_1:{p:"2.5",t:"Napoleon maakt einde aan de periode van het Directoire",blz:"44",why:"Ken het Directoire (1795–1799), de problemen ervan en hoe Napoleon in 1799 de macht greep."},
+ a25_2:{p:"2.5",t:"Napoleon verbreidt ideeën van de Franse Revolutie",blz:"44–45",why:"Ken de Code Napoléon (1804): welke revolutionaire ideeën voerde Napoleon wel in en welke niet?"},
+ a25_3:{p:"2.5",t:"Napoleon komt ten val",blz:"45",why:"Waarom keerden de veroverde volken zich tegen Napoleon, en hoe liep het af (Elba, Waterloo)?"},
+ a25_4:{p:"2.5",t:"Gevolgen: wat bleef er over van de Franse Revolutie?",blz:"45",why:"Ken de blijvende gevolgen van de revolutie in Europa: die komen vaak terug in toetsen."},
+};
+
+/* ============ VRAGEN ============
+ F = invulvraag (___ = het gat), antwoorden = alle goed gerekende varianten
+ C = opvolgvraag: meerdere stappen. S = invulstap, M = meerkeuzestap (eerste optie is goed, wordt geschud) */
+const Q=[];
+const F=(a,q,ans,ex)=>Q.push({type:"fill",a,steps:[{k:"fill",q,ans,ex}]});
+const C=(a,...steps)=>Q.push({type:"chain",a,steps});
+const S=(q,ans,ex)=>({k:"fill",q,ans,ex});
+const M=(q,opts,ex)=>({k:"mc",q,opts,ex});
+
+/* --- §2.3 --- */
+F("a23_1","Het bestuur van de Franse koningen in de 18e eeuw noemen we het ___.",["oude regime","ancien regime"]);
+F("a23_1","Een kenmerk van het Oude Regime is ___: alle macht ligt in handen van de koning.",["autocratie"]);
+F("a23_1","De Franse samenleving was verdeeld in drie ___ (bevolkingslagen).",["standen"]);
+F("a23_1","De Eerste Stand was de ___.",["geestelijkheid","geestelijken","clerus"]);
+F("a23_1","De Tweede Stand was de ___.",["adel","edelen"]);
+F("a23_1","De Derde Stand bestond uit de burgers in de steden en de ___.",["boeren"]);
+F("a23_1","Onder het Oude Regime was er ongelijkheid en ___ van mensen op politiek, economisch en sociaal gebied.",["onvrijheid"]);
+C("a23_1",S("Hoeveel standen had de Franse samenleving onder het Oude Regime?",["3","drie"]),M("Bij welke stand hoorden de meeste Fransen?",["De Derde Stand","De Eerste Stand","De Tweede Stand"],"Geestelijken waren ongeveer 1% en edelen ongeveer 1,5% van de bevolking. Alle anderen hoorden bij de Derde Stand."));
+C("a23_1",M("Welke stand stond bovenaan: de geestelijkheid of de adel?",["De geestelijkheid (Eerste Stand)","De adel (Eerste Stand)"]),S("Hoe heet de stand van de burgers en boeren?",["derde stand","de derde stand"]));
+
+
+F("a23_2","Omstreeks het jaar ___ raakte Frankrijk in grote economische problemen.",["1788"]);
+F("a23_2","Door de vele ___ van de Franse koningen was de schatkist bijna leeg.",["oorlogen"]);
+F("a23_2","In 1787–1788 was de ___ heel slecht.",["oogst","oogsten"]);
+F("a23_2","Door de slechte oogst stegen de ___ sterk.",["broodprijzen","broodprijs","prijs van brood","prijzen van brood"]);
+F("a23_2","Lodewijk XVI wilde de ___ veel meer belasting laten betalen.",["edelen","adel"]);
+F("a23_2","De edelen zeiden dat de ___ om goedkeuring moest worden gevraagd voor de nieuwe belasting.",["staten-generaal","staten generaal"]);
+F("a23_2","De Staten-Generaal was een vergadering van de drie standen onder leiding van de ___.",["koning"]);
+F("a23_2","In de Staten-Generaal had iedere stand bij het stemmen ___ stem.",["een","1"]);
+F("a23_2","De klachten en wensen van de inwoners werden opgeschreven in ___.",["cahiers","cahier","cahiers de doleances"]);
+F("a23_2","De koning die de Staten-Generaal bijeenriep, was Lodewijk ___.",["xvi","16","de zestiende","zestiende"]);
+F("a23_2","In de Cahiers werden ___ dieper liggende oorzaken van de Franse Revolutie zichtbaar.",["zes","6"]);
+F("a23_2","De regering kon de ___ van het land bijna niet meer betalen.",["schulden","schuld"]);
+C("a23_2",M("Waarom dachten de edelen dat ze een stemming in de Staten-Generaal zouden winnen?",["Veel hoge geestelijken waren ook van adel, dus de Eerste en Tweede Stand zouden samen tegenstemmen","De adel had de meeste afgevaardigden","De koning stemde altijd mee met de adel","De Derde Stand mocht niet stemmen"]),S("Hoeveel van de drie stemmen zouden de Eerste en Tweede Stand dan samen hebben?",["2","twee"]));
+C("a23_2",M("Wat was het gevolg van de slechte oogst voor de mensen in de steden?",["Ze konden geen eten meer betalen, omdat de broodprijzen sterk stegen","Ze kregen meer werk","Ze hoefden minder belasting te betalen","Ze trokken massaal naar het platteland"]),S("Vul in: door de slechte oogst kregen niet alleen de ___ het moeilijk.",["boeren"]));
+C("a23_2",M("Wie stelde voor om de edelen meer belasting te laten betalen?",["Een minister van de koning","De paus","De Derde Stand","De Staten-Generaal"]),M("Hoe reageerden de edelen?",["Ze protesteerden en eisten dat de Staten-Generaal om goedkeuring werd gevraagd","Ze betaalden zonder morren","Ze vluchtten naar het buitenland","Ze sloten zich aan bij de boeren"]));
+C("a23_2",M("Hoe bereidden de gemeenten zich voor op de Staten-Generaal?",["Volgens oud gebruik kwamen de bewoners bijeen en schreven hun klachten en wensen op","De koning stuurde soldaten naar alle gemeenten","De Kerk hield in elke gemeente een preek","Er werden verkiezingen voor een parlement gehouden"]),S("Hoe heten de boeken met klachten en wensen?",["cahiers","cahier"]));
+
+F("a23_3","De Kerk bezat ongeveer ___% van al het land in Frankrijk.",["10"]);
+F("a23_3","De geestelijken maakten maar ___% van de bevolking uit.",["1"]);
+F("a23_3","De Kerk mocht alle Fransen ___ laten betalen.",["belasting","belastingen"]);
+F("a23_3","Naast godsdienstige taken verzorgden de geestelijken een groot deel van het ___.",["onderwijs"]);
+F("a23_3","Naast het onderwijs hielpen geestelijken ook de ___.",["armen"]);
+C("a23_3",M("Moest de Kerk zelf belasting betalen?",["Nee","Ja"]),M("Wat deed de Kerk in ruil voor dit voorrecht?",["Ze schonk regelmatig een bedrag aan de staat","Ze leverde soldaten aan het leger","Ze betaalde de schulden van de koning af","Ze gaf grond aan de boeren"]));
+C("a23_3",S("De Kerk schonk regelmatig een bedrag aan de staat. Wie bepaalde hoe hoog dat bedrag was?",["de kerk","kerk","de kerk zelf","geestelijkheid","de geestelijkheid","geestelijken"]),M("Waarom is dat een voorrecht?",["De Kerk kon zelf kiezen hoeveel ze betaalde, terwijl gewone Fransen moesten betalen wat werd opgelegd","Omdat de Kerk daardoor meer moest betalen dan anderen","Omdat de koning het bedrag terugbetaalde","Omdat het bedrag naar de armen ging"]));
+C("a23_3",M("Welke vergelijking klopt?",["De geestelijken waren ± 1% van de bevolking en de Kerk bezat ± 10% van het land","De geestelijken waren ± 10% van de bevolking en de Kerk bezat ± 1% van het land","De geestelijken waren ± 20% van de bevolking en de Kerk bezat ± 20% van het land","De geestelijken waren ± 1,5% van de bevolking en de Kerk bezat ± 20% van het land"]),M("Wat zegt dat over de Kerk?",["Een heel kleine groep bezat heel veel land","De Kerk was arm","De Kerk had weinig invloed","De Kerk was de grootste stand"]));
+
+F("a23_4","Ongeveer ___% van de bevolking was van adel.",["1,5","1.5","anderhalf"]);
+F("a23_4","De adel bezat ongeveer ___% van het land.",["20"]);
+F("a23_4","De edelen hoefden bijna geen ___ te betalen.",["belasting","belastingen"]);
+F("a23_4","Een hoge edelman kon in het bestuur bijvoorbeeld ___ worden.",["minister"]);
+C("a23_4",S("Hoge edelen kregen belangrijke functies. Welke functie kregen zij in het leger?",["officier","officieren","hoge officier"]),M("En welke functie in de Kerk noemt het boek als voorbeeld?",["Bisschop of abt","Pastoor of koster","Paus","Monnik"]));
+C("a23_4",M("Wie bezat meer land: de adel of de Kerk?",["De adel (± 20%)","De Kerk (± 10%)"]),M("Welk deel van de bevolking was de adel?",["± 1,5%","± 10%","± 20%","± 50%"]));
+
+F("a23_5","De boeren wilden meer ___, eerlijker belastingen en afschaffing van de verplichtingen aan de adel.",["grond","land"]);
+F("a23_5","Na de ___ waren de meeste boeren vrij geworden.",["middeleeuwen"]);
+F("a23_5","Boeren moesten hun koren laten malen in de ___ van hun heer.",["molen"]);
+F("a23_5","Boeren moesten hun brood bakken in de ___ van hun heer.",["oven"]);
+F("a23_5","Boeren moesten hun druiven persen in de ___ van hun heer.",["wijnpers"]);
+F("a23_5","Boeren moesten de wegen en ___ onderhouden op het gebied van hun heer.",["bruggen"]);
+C("a23_5",M("Wat moesten de boeren geven voor het gebruik van de molen, oven en wijnpers?",["Een deel van de oogst","Een paar dagen per jaar soldaat zijn","Niets, het was gratis","Hun kinderen als knecht"]),M("Wat gebeurde er als de oogst slecht was?",["Ze moesten toch eerst de heer betalen; wat overbleef was te weinig","De heer schold de betaling kwijt","De koning betaalde voor hen","De Kerk betaalde voor hen"]));
+C("a23_5",M("Welke wens hoorde NIET bij de boeren?",["Vrijheid van drukpers","Meer grond","Eerlijker belastingen","Afschaffing van de verplichtingen aan de adel"]),M("Van welke groep was gebrek aan vrijheid van drukpers wél een klacht?",["De bourgeoisie (rijke burgers in de steden)","De adel","De geestelijkheid","De werklieden in de nijverheid"]));
+C("a23_5",M("Waren de boeren in 1788 nog horigen zoals in de Middeleeuwen?",["Nee, de meeste boeren waren na de Middeleeuwen vrij geworden","Ja, ze waren allemaal horig"]),M("Waarom hadden ze dan toch klachten over de adel?",["De edelen handhaafden veel middeleeuwse verplichtingen","De edelen namen al hun grond af","De edelen lieten hen in het leger dienen","De edelen verboden hen te trouwen"]));
+
+F("a23_6","De meeste mensen in de steden werkten in de ___.",["nijverheid"]);
+F("a23_6","De rijke burgers in de steden worden de ___ genoemd.",["bourgeoisie"]);
+F("a23_6","Het loon van de werklieden was zo ___ dat ze nauwelijks eten, kleding en huis konden betalen.",["laag"]);
+F("a23_6","Werklieden werkten vaak onder ongezonde en ___ omstandigheden.",["onveilige","onveilig"]);
+F("a23_6","De bourgeoisie klaagde dat er geen vrijheid van meningsuiting en van ___ was.",["drukpers"]);
+C("a23_6",M("Welke klacht hoorde bij de bourgeoisie en NIET bij de werklieden?",["Ze mochten geen belangrijke functies in regering, leger en Kerk krijgen","Het loon was te laag","Ze moesten lang en hard werken","Ze werkten onder onveilige omstandigheden"]),S("Wie mochten die belangrijke functies wél uitoefenen?",["edelen","adel","de adel","de edelen"]));
+C("a23_6",M("De bourgeoisie betaalde veel belasting. Wie betaalden niet of nauwelijks belasting?",["Adel en geestelijkheid","Boeren en werklieden","Alleen de koning","Alleen de geestelijkheid"]),M("Was de bourgeoisie een grote of een kleine groep in de stad?",["Een kleine bovenlaag","De grote meerderheid"]));
+
+F("a23_7","Het ___ werkte slecht: veel hoge ambtenaren leverden slecht werk.",["ambtenarenapparaat"]);
+F("a23_7","Hoge functies konden bij de koning worden ___.",["gekocht"]);
+F("a23_7","Bij het slechte bestuur hoort ook dat de ___ bijna leeg was (zie blz. 38).",["schatkist"]);
+C("a23_7",M("Waarom was slecht bestuur door de koning zo'n groot probleem?",["Hij had in Frankrijk als enige het voor het zeggen","Het parlement werkte hem steeds tegen","Hij was vaak in het buitenland","De Kerk besliste alles"]),S("Hoe heet het als alle macht in handen van de koning ligt?",["autocratie","absolutisme","absolute monarchie","alleenheerschappij"]));
+C("a23_7",M("Wie koos de koning bij voorkeur voor een hoge functie?",["Mensen die veel geld wilden geven","Mensen die het meest geschikt waren","Mensen uit de Derde Stand","Mensen die door het volk gekozen waren"]),M("Wat was daarvan het gevolg?",["Veel hoge ambtenaren leverden slecht werk","De schatkist raakte vol","Het leger werd sterker","De boeren kregen meer rechten"]));
+
+F("a23_8","Toezicht van Kerk en Staat op alles wat geschreven, gedrukt en gezegd werd, heet ___.",["censuur"]);
+F("a23_8","Wie kritiek gaf op Kerk of koning kon een spreekverbod of ___ krijgen.",["gevangenisstraf","gevangenis","celstraf"]);
+F("a23_8","Twee ideeën van de Verlichting zijn vrijheid en ___ voor iedereen.",["gelijkheid"]);
+F("a23_8","Volgens de verlichters moest het ___ de hoogste macht in de staat hebben.",["volk"]);
+F("a23_8","Sommige drukkers deden alsof het boek in het ___ was gedrukt.",["buitenland"]);
+F("a23_8","Sommige schrijvers vermeldden hun ___ niet.",["naam"]);
+F("a23_8","De ___ en sommige kritische boeken en toneelstukken werden niet verboden.",["salons","salon"]);
+C("a23_8",M("Hoe verstopten verlichters hun kritiek op de eigen samenleving?",["In verhalen over andere volken, zoals Indianen, Perzen of Chinezen","In liedjes voor de koning","In preken in de kerk","In brieven aan de paus"]),M("Wat was nóg een manier om de censuur te ontwijken?",["Het boek in het buitenland publiceren","Het boek aan de koning opdragen","Het boek alleen voorlezen aan boeren","Het boek in de kerk laten drukken"]));
+C("a23_8",M("Werd de censuur in Frankrijk altijd streng toegepast?",["Nee, soms viel het mee","Ja, altijd"]),M("Waarom viel het soms mee?",["Veel ambtenaren vonden sommige ideeën van de verlichters helemaal niet slecht","De koning was zelf een verlichter","Er waren geen drukkers in Frankrijk","De Kerk steunde de verlichters"]));
+
+/* --- §2.4 --- */
+F("a24_c1","De koning besliste dat er net als vroeger per ___ moest worden gestemd.",["stand"]);
+F("a24_c1","De vertegenwoordigers van de Derde Stand noemden zich de ___.",["nationale vergadering"]);
+F("a24_c1","Met de naam Nationale Vergadering bedoelden ze dat deze vergadering het hele Franse ___ vertegenwoordigde.",["volk"]);
+F("a24_c1","De Nationale Vergadering besloot dat er een ___ moest komen.",["grondwet"]);
+F("a24_c1","Nadat de koning de vergaderzaal liet afsluiten, kwamen de afgevaardigden bijeen in een ___.",["kaatsbaan"]);
+F("a24_c1","'Wij gaan pas uiteen als we hier op de punt van de ___ uit worden gedreven.'",["bajonet"]);
+F("a24_c1","De Derde Stand kreeg al snel steun van de meeste ___ geestelijken.",["lage"]);
+C("a24_c1",M("Hoe wilde de Derde Stand laten stemmen?",["Iedereen in de vergadering stemt voor zichzelf","Per stand, net als vroeger","Alleen de koning beslist","Alleen de edelen stemmen"]),M("Waarom wilde de Derde Stand dat?",["Zo hoopten ze een meerderheid te krijgen voor hun plannen","Zo ging de vergadering sneller","Dat had de koning voorgesteld","Zo kreeg de adel meer stemmen"]));
+C("a24_c1",M("Waarover wilde de koning in de Staten-Generaal alleen praten?",["Over geld voor de bijna lege schatkist","Over een nieuwe grondwet","Over de rechten van de boeren","Over oorlog met Oostenrijk"]),M("Wat wilde de Derde Stand?",["Ook over andere dingen dan de financiën spreken","Alleen over belastingen praten","De vergadering zo snel mogelijk beëindigen","De koning meer macht geven"]));
+C("a24_c1",M("Wat moest er volgens de Nationale Vergadering in de grondwet komen?",["De macht van de koning wordt beperkt en de rechten en plichten van alle Fransen worden vastgelegd","De koning krijgt alle macht","De adel krijgt meer voorrechten","De Kerk wordt de baas van Frankrijk"]),M("Hoe reageerde Lodewijk XVI eerst?",["Hij verbood de Derde Stand verder te vergaderen en liet de zaal afsluiten","Hij was het er meteen mee eens","Hij vluchtte naar het buitenland","Hij riep de Derde Stand uit tot regering"]));
+C("a24_c1",M("Wat deed de koning toen bleek dat niemand naar hem luisterde?",["Hij gaf toe en beval edelen en hoge geestelijken mee te doen aan de Nationale Vergadering","Hij liet de afgevaardigden arresteren","Hij trad af","Hij schafte de Staten-Generaal af"]),M("Wat deed hij daarna, op aanraden van de edelen?",["Hij liet troepen naar de rand van Parijs komen","Hij gaf de boeren grond","Hij verklaarde Oostenrijk de oorlog","Hij liet de Bastille afbreken"]));
+C("a24_c1",M("Tussen wie ging de strijd eerst?",["Tussen de koning en de adel","Tussen de Derde Stand en de koning","Tussen Frankrijk en Oostenrijk","Tussen boeren en burgers"]),M("En tussen wie ging de strijd daarna?",["De Derde Stand tegen de koning en de adel","De koning tegen de adel","De Kerk tegen de adel","Parijs tegen het platteland"]));
+F("a24_c2","De Bastille werd bestormd op ___ juli 1789.",["14"]);
+F("a24_c2","De ___ juli is in Frankrijk een nationale feestdag.",["14","14e","14de"]);
+F("a24_c2","De Bastille werd bestormd door arme ___.",["parijzenaars"]);
+C("a24_c2",M("Waarom bestormden de arme Parijzenaars de Bastille?",["Ze waren bang voor de soldaten aan de rand van Parijs","Ze wilden de koning bevrijden","Ze zochten eten","De Kerk had erom gevraagd"]),M("Wat deed de koning na de val van de Bastille?",["Hij stuurde de soldaten weg","Hij liet nog meer soldaten komen","Hij vluchtte naar Oostenrijk","Hij liet de Nationale Vergadering opheffen"]));
+C("a24_c2",M("Wat deden veel edelen na de val van de Bastille?",["Ze vluchtten het land uit","Ze sloten zich aan bij de Parijzenaars","Ze bestormden Versailles","Ze werden lid van de Derde Stand"]),M("Wie had volgens het boek de Nationale Vergadering gered?",["De Parijse bevolking","De boeren","Het leger","De koning"]));
+F("a24_c3","Na de val van de Bastille ging het verhaal rond dat de edelen ___ verzamelden om boeren te vermoorden.",["soldaten"]);
+F("a24_c3","Uit haat tegen de adel gingen boeren de ___ van edelen plunderen.",["landgoederen","landgoed","kastelen"]);
+F("a24_c3","In de nacht van 4 op 5 ___ 1789 moest de adel afstand doen van zijn voorrechten.",["augustus"]);
+C("a24_c3",M("Wat besloot de Nationale Vergadering om de opstand van de boeren te stoppen?",["De adel moest afstand doen van zijn voorrechten","De boeren moesten meer belasting betalen","Het leger moest de boeren neerschieten","De koning moest aftreden"]),M("Hoe reageerde de koning eerst op dat besluit?",["Hij wilde het niet goedkeuren","Hij keurde het meteen goed","Hij vluchtte","Hij liet het aan de Kerk over"]));
+C("a24_c3",S("Van waar naar waar moest de koning met zijn gezin verhuizen? Van Versailles naar ___",["parijs"]),M("Wat deed de koning daar?",["Uit angst voor nieuwe problemen keurde hij goed waar hij eerst tegen was","Hij riep de adel op tot verzet","Hij ontbond de Nationale Vergadering","Hij liet de Bastille herbouwen"]));
+F("a24_1","Op 26 augustus 1789 nam de Nationale Vergadering de Verklaring van de Rechten van de Mens en de ___ aan.",["burger"]);
+F("a24_1","De Verklaring van de Rechten van de Mens werd aangenomen op ___ augustus 1789.",["26"]);
+F("a24_1","De nieuwe grondwet kwam in het jaar ___ gereed.",["1791"]);
+F("a24_1","In de Verklaring werden ideeën van de ___ over vrijheid en gelijkheid vastgelegd.",["verlichters","verlichting"]);
+C("a24_1",M("Wat mochten edelen volgens de nieuwe regels NIET meer?",["Recht spreken op hun landgoederen, belasting heffen en speciale diensten vragen","Grond bezitten","In Frankrijk wonen","Trouwen met iemand uit de Derde Stand"]),S("In welk document werd de afschaffing van de voorrechten verder uitgewerkt?",["grondwet","de grondwet"]));
+F("a24_c4","De Franse naam van de Verklaring is 'Déclaration des Droits de l'___'.",["homme"]);
+F("a24_c4","Rechten die alle mensen hebben omdat ze mens zijn, heten ___.",["mensenrechten"]);
+F("a24_c4","Basisrechten van burgers tegenover hun staat, die in een grondwet staan, heten ___.",["grondrechten"]);
+F("a24_c4","Artikel I: de mensen zijn vrij en ___ in rechten.",["gelijk"]);
+F("a24_c4","Artikel IX: ieder mens moet voor ___ worden gehouden tot hij schuldig is verklaard.",["onschuldig"]);
+F("a24_c4","Artikel VI: de wet is de wil van het ___.",["volk"]);
+F("a24_c4","Artikel III: niemand mag gezag uitoefenen zonder toestemming van het ___.",["volk"]);
+F("a24_c4","Pas in de ___e eeuw boekten vrouwen succes in de strijd om gelijke rechten.",["20","twintigste"]);
+C("a24_c4",S("Welke Franse vrouw vroeg tijdens de revolutie om gelijke rechten voor vrouwen?",["olympe de gouges","de gouges","olympe"]),M("Hoe liep het met haar af?",["De radicalen veroordeelden haar ter dood","Ze werd lid van de Nationale Vergadering","Ze vluchtte naar Amerika","Ze kreeg haar zin"]));
+C("a24_c4",M("Welke vier natuurlijke rechten noemt artikel II?",["Vrijheid, eigendom, veiligheid en verzet tegen onderdrukking","Vrijheid, gelijkheid, broederschap en geloof","Onderwijs, werk, inkomen en woonruimte","Kiesrecht, persvrijheid, godsdienst en eigendom"]),M("Welk recht is pas later toegevoegd?",["Het recht op onderwijs","Het recht op vrijheid","Het recht op veiligheid","Het recht op eigendom"]));
+C("a24_c4",M("Wat betekende 'gelijke rechten' lange tijd in de praktijk?",["Gelijke rechten voor alle mannen of een deel van hen","Gelijke rechten voor iedereen, ook vrouwen","Gelijke rechten alleen voor edelen","Gelijke rechten alleen voor kinderen"]),M("Wie had in de Nationale Vergadering de meeste macht toen de Verklaring werd aangenomen?",["De gegoede burgerij","De arme boeren","De adel","De koning"]));
+C("a24_c4",M("Welk artikel gaat over vrijheid van meningsuiting?",["Artikel XI","Artikel I","Artikel VII","Artikel IV"]),M("Hoe omschrijft artikel IV vrijheid?",["Alles kunnen doen wat anderen niet schaadt","Alles mogen doen wat je wilt","Doen wat de koning toestaat","Stemmen bij verkiezingen"]));
+F("a24_1","Alle ambten in regering, Kerk en leger werden voor iedereen opengesteld: je ___ deed er niet meer toe.",["afkomst"]);
+F("a24_1","Alle geestelijken moesten een ___ van trouw aan de regering afleggen.",["eed"]);
+F("a24_1","Het ___ van de Kerk werd afgenomen.",["grondbezit","land","grond"]);
+F("a24_1","De geestelijken kregen voortaan een ___ van de regering.",["salaris","loon"]);
+F("a24_1","Aan de arbeiders werd het verboden te staken en ___ op te richten.",["vakverenigingen","vakbonden","vakvereniging","vakbond"]);
+F("a24_1","De grondwet beperkte de macht van de ___ sterk.",["koning"]);
+F("a24_1","De ___ kregen meer vrijheid om te handelen.",["zakenlieden","zakenmensen","handelaren","kooplieden"]);
+C("a24_1",M("Wie konden de grond kopen die van de Kerk was afgenomen?",["De bourgeoisie en de rijke boeren","De arme boeren","De edelen","De werklieden"]),M("Waarom profiteerden de arme boeren niet?",["Ze hadden er geen geld voor","Het was hun verboden door de Kerk","Ze wilden geen grond","De grond ging naar het leger"]));
+C("a24_1",M("In wiens handen kwam door de grondwet de meeste macht?",["Rijke burgers","De koning","De arme boeren","De geestelijkheid"]),M("Wie kregen kiesrecht?",["Alleen mannen met enig bezit","Alle mannen en vrouwen","Alle mannen","Alleen edelen"]));
+C("a24_1",M("Kwam er volledige godsdienstvrijheid?",["Nee","Ja"]),M("Wat veranderde er wél voor de geestelijken?",["Ze moesten trouw zweren aan de regering en kregen een salaris","Ze kregen meer grond","Ze hoefden nooit meer belasting te betalen","Ze kregen alle macht in het parlement"]));
+
+F("a24_2","In ___ probeerde de koning met zijn gezin naar het buitenland te vluchten.",["1791"]);
+F("a24_2","In het buitenland wachtte een leger van Franse ___ op de koning.",["edelen","adel"]);
+F("a24_2","In april 1792 verklaarde Frankrijk de oorlog aan ___.",["oostenrijk"]);
+F("a24_2","Oostenrijk was het geboorteland van koningin ___.",["marie antoinette"]);
+F("a24_2","___ kwam Oostenrijk te hulp; samen vielen ze Frankrijk binnen.",["pruisen"]);
+F("a24_2","Uit woede over de inval werd in Parijs het ___ van Lodewijk door revolutionairen bestormd.",["paleis"]);
+F("a24_2","In september 1792 werd de koning afgezet en werd Frankrijk een ___.",["republiek"]);
+F("a24_2","In januari 1793 werd Lodewijk XVI beschuldigd van ___.",["landverraad","verraad","hoogverraad"]);
+F("a24_2","Lodewijk XVI werd terechtgesteld op ___ januari 1793.",["21"]);
+C("a24_2",M("Lukte de vlucht van de koning in 1791?",["Nee, de vlucht mislukte","Ja, hij bereikte het buitenland"]),M("Wat was het gevolg?",["De angst voor een buitenlandse aanval om de koning te helpen groeide","De koning kreeg meer macht","De revolutie was meteen voorbij","De edelen gaven zich over"]));
+C("a24_2",M("Waarom begon de revolutionaire regering zelf een oorlog?",["Om een einde te maken aan de verdeeldheid onder de Fransen","Om de koning te bevrijden","Om nieuwe koloniën te veroveren","Omdat de paus dat vroeg"]),M("Wat hoopte de regering nog meer met de oorlog?",["Dat andere volken dezelfde rechten zouden krijgen als de Fransen","Dat Lodewijk XVI weer alle macht zou krijgen","Dat de adel haar voorrechten terug zou krijgen","Dat Engeland een bondgenoot werd"]));
+C("a24_2",M("Hoe groot was de meerderheid in het parlement die Lodewijk ter dood veroordeelde?",["Een zeer kleine meerderheid","Een enorme meerderheid","Iedereen stemde voor","Er werd niet gestemd"]),S("Vul het citaat aan: 'Lodewijk moet sterven om het land te laten ___.'",["leven"]));
+C("a24_2",M("Welk land noemt het boek NIET als helper van Oostenrijk en Pruisen in 1793?",["Rusland","Engeland","De Republiek der Zeven Verenigde Nederlanden","Spanje"]),M("Wat betekende dit voor Frankrijk begin 1793?",["Frankrijk werd van alle kanten aangevallen","Frankrijk won meteen de oorlog","Frankrijk sloot vrede","Frankrijk kreeg weer een koning"]));
+C("a24_2",S("Waarom was het extra pijnlijk dat Frankrijk juist Oostenrijk de oorlog verklaarde? Het was het geboorteland van koningin ___.",["marie antoinette"]),M("Wat gebeurde er nadat de Pruisische en Oostenrijkse troepen Frankrijk binnenvielen?",["Revolutionairen bestormden het paleis en namen de koning en zijn gezin gevangen","De koning vluchtte naar Oostenrijk","Frankrijk gaf zich over","De Staten-Generaal werd bijeengeroepen"]));
+
+F("a24_3","Edelen en hoge geestelijken die vonden dat de hervormingen te ver gingen, werden de ___ genoemd.",["reactionairen"]);
+F("a24_3","Een kleine groep die nog meer hervormingen wilde, waren de ___.",["radicalen"]);
+F("a24_3","De regering bestond eerst uit ___ revolutionairen, die dachten dat alle Fransen hen zouden steunen.",["gematigde","gematigden"]);
+C("a24_3",M("Van wie kregen de reactionairen steun buiten Frankrijk?",["Van veel vorsten","Van de radicalen","Van de Parijse arbeiders","Van niemand"]),M("Waarom steunden die vorsten hen?",["Ze waren bang voor een revolutie in hun eigen land","Ze wilden Frankrijk veroveren","Ze waren familie van Robespierre","Ze wilden de Verlichting verspreiden"]));
+C("a24_3",M("Welke groep in Frankrijk steunde de reactionairen?",["Veel boeren","De arme Parijzenaars","De radicalen","De bourgeoisie in Parijs"]),M("Welke reden hadden die boeren NIET?",["Ze wilden kiesrecht voor iedereen","Ze wilden niet in het buitenland vechten","Ze vonden dat de Parijzenaars te veel te vertellen hadden","Ze vonden dat de regering te veel maatregelen tegen de Kerk nam"]));
+C("a24_3",M("Wat wilden de radicalen?",["Kiesrecht voor iedereen, hogere lonen en lagere prijzen","De koning terug aan de macht","Minder hervormingen en meer macht voor de Kerk","Kiesrecht alleen voor rijke mannen"]),M("Van wie kregen de radicalen steun?",["Van de minder rijke burgers, vooral in Parijs","Van de edelen","Van buitenlandse vorsten","Van de hoge geestelijken"]));
+C("a24_3",M("Waren de reactionairen in Frankrijk met veel of met weinig?",["Met weinig","Met heel veel"]),S("Hoe heet de groep die juist nóg meer hervormingen wilde?",["radicalen","de radicalen"]));
+
+F("a24_4","De strijd tussen gematigden en radicalen werd in het jaar ___ beslist.",["1793"]);
+F("a24_4","De radicalen stonden onder leiding van ___.",["robespierre"]);
+F("a24_4","In juni 1793 omsingelden ongeveer ___ gewapende Parijzenaars het parlementsgebouw.",["80000","tachtigduizend"]);
+F("a24_4","De Parijzenaars wilden ___ gematigden gevangennemen.",["29"]);
+C("a24_4",S("Hoeveel van die gematigden wisten te vluchten?",["8","acht"]),M("Wat gebeurde er met de anderen?",["Ze werden gearresteerd en enkele maanden later terechtgesteld","Ze werden vrijgelaten","Ze werden verbannen naar Amerika","Ze werden lid van de radicalen"]));
+C("a24_4",M("Wie steunde Robespierre en de radicalen bij deze machtsgreep?",["De arme Parijse bevolking","De adel","De boeren op het platteland","Het Oostenrijkse leger"]),M("Wat was het resultaat?",["De radicalen kregen de meerderheid in de Nationale Vergadering","Robespierre werd koning","Het parlement werd opgeheven","De gematigden wonnen"]));
+
+F("a24_5","De periode van massale executies noemen we de ___.",["terreur"]);
+F("a24_5","Wie beschuldigd werd, kreeg bijna altijd de ___.",["doodstraf"]);
+F("a24_5","Tot de eerste slachtoffers van de Terreur behoorde koningin ___.",["marie antoinette"]);
+F("a24_5","Tijdens de Terreur werden ___ mensen tot de guillotine veroordeeld.",["13216"]);
+F("a24_5","Daarnaast werden nog ongeveer ___ mensen zonder enige vorm van rechtspraak gedood.",["22000","tweeëntwintigduizend","tweeentwintigduizend"]);
+C("a24_5",M("Wie was volgens de radicalen een vijand van de revolutie?",["Iedereen die het niet met hen eens was","Alleen buitenlandse soldaten","Alleen de koning","Alleen de edelen"]),M("Uit welke bevolkingslagen kwamen de slachtoffers?",["Uit alle bevolkingslagen","Alleen uit de adel","Alleen uit de geestelijkheid","Alleen uit de bourgeoisie"]));
+C("a24_5",M("Kregen beschuldigden een eerlijke kans om zich te verdedigen?",["Nee, nauwelijks","Ja, met een advocaat en getuigen"]),S("Met welk werktuig werden de veroordeelden terechtgesteld?",["guillotine","valbijl"]));
+
+F("a24_6","Overal in Frankrijk gingen ___ controleren of de bevelen van de regering goed werden uitgevoerd.",["afgevaardigden"]);
+F("a24_6","Als eerste land in de geschiedenis voerde Frankrijk de algemene ___ in.",["dienstplicht"]);
+F("a24_6","De algemene dienstplicht werd ingevoerd in ___ 1793.",["augustus"]);
+F("a24_6","Officier kon je alleen worden als je daarvoor ___ was.",["bekwaam","geschikt"]);
+C("a24_6",M("Wat was het voordeel van de algemene dienstplicht?",["Frankrijk kreeg een groter leger dan zijn tegenstanders","Soldaten kregen meer loon","Er hoefde minder belasting te worden betaald","De adel hoefde niet meer te vechten"]),M("Wat voor legers hadden de tegenstanders?",["Kleinere beroepslegers en huursoldaten","Ook dienstplichtige legers","Alleen vrijwilligers","Alleen ridders"]));
+C("a24_6",M("Wat gebeurde er met officieren die hun soldaten lieten terugtrekken?",["Ze werden in de gevangenis gezet","Ze kregen een medaille","Ze werden gewone soldaat","Er gebeurde niets"]),M("Wie hielden het leger in de gaten?",["Afgevaardigden van de regering","De koning","De Kerk","Buitenlandse officieren"]));
+C("a24_6",M("Kregen de radicalen steun van het grootste deel van de Fransen?",["Ja","Nee"]),M("Waardoor kwam dat, behalve door de Terreur?",["Door een goede organisatie van het bestuur en het leger","Doordat ze de koning terugbrachten","Doordat ze alle belastingen afschaften","Doordat de Kerk hen steunde"]));
+
+F("a24_7","Het beroemdste lied van de Franse soldaten was de ___.",["marseillaise"]);
+F("a24_7","De Marseillaise ontstond in het jaar ___.",["1792"]);
+F("a24_7","In ___ werd de Marseillaise het Franse volkslied.",["1795"]);
+F("a24_7","De Marseillaise begint met: 'Vooruit kinderen van het ___, de dag van roem is aangebroken.'",["vaderland"]);
+C("a24_7",M("Hoe trokken de Franse soldaten ten strijde?",["Zingend","In stilte","Biddend","Te paard"]),M("Wat gebeurde er met de buitenlandse legers en hun Franse medestanders?",["Ze werden het land uitgedreven","Ze veroverden Parijs","Ze sloten vrede met Robespierre","Ze bleven in Frankrijk"]));
+C("a24_7",S("Hoe heet het lied dat in 1792 ontstond?",["marseillaise","de marseillaise"]),S("Wat werd dit lied in 1795?",["volkslied","het volkslied","het franse volkslied","frans volkslied"]));
+
+F("a24_8","Robespierre en zijn aanhangers werden in juli ___ geëxecuteerd.",["1794"]);
+F("a24_8","In een spannende vergadering wist de meerderheid Robespierre en zijn aanhangers ___ de wet te stellen.",["buiten"]);
+F("a24_8","Robespierre en zijn aanhangers werden de ___ dag geëxecuteerd.",["volgende"]);
+C("a24_8",M("Waarom vonden de radicalen de Terreur nodig?",["Om Frankrijk en de ideeën van de revolutie te redden","Om de koning te beschermen","Om de Kerk te versterken","Om geld te verdienen"]),M("Waarom wilden uiteindelijk ook veel radicalen een einde aan de Terreur?",["Mensen werden zomaar beschuldigd en ook radicalen kwamen onder de guillotine","De oorlog was verloren","De koning was teruggekeerd","Het geld was op"]));
+C("a24_8",M("Wie waren het erover eens dat de Terreur moest stoppen?",["De gematigden én veel radicalen","Alleen de koning","Alleen de buitenlandse vorsten","Niemand"]),S("Wie was de leider die daarna werd geëxecuteerd?",["robespierre"]));
+
+
+/* --- §2.5 --- */
+F("a25_1","Na de Terreur wist de ___ de macht weer in handen te krijgen.",["bourgeoisie"]);
+F("a25_1","De leiding kwam bij vijf personen, die ___ werden genoemd.",["directeuren"]);
+F("a25_1","De periode 1795–1799 heet het ___.",["directoire"]);
+F("a25_1","Jaarlijks werd ___ van de vijf directeuren vervangen.",["een","1"]);
+F("a25_1","Onder het Directoire mocht je alleen stemmen als je een bepaalde hoeveelheid ___ betaalde.",["belasting","belastingen"]);
+F("a25_1","In ___ nam Napoleon, gesteund door zijn troepen, zelf de macht in handen.",["1799"]);
+F("a25_1","Het Directoire was aan de macht van 1795 tot ___.",["1799"]);
+C("a25_1",M("Welk plan hadden de radicalen NIET voor hun nieuwe grondwet?",["Kiesrecht alleen voor rijke burgers","Kiesrecht voor iedereen","Recht op onderwijs voor iedereen","Overheidszorg voor de armen"]),M("Waarom kwam er niets van die plannen terecht?",["Door de dood van Robespierre en zijn radicale aanhangers","Doordat Napoleon ze verbood","Doordat de koning terugkwam","Doordat Oostenrijk Parijs veroverde"]));
+C("a25_1",M("Welk probleem hoorde NIET bij het Directoire?",["Een opstand van de radicalen in Rusland","Een grote hongersnood","Buitenlandse vijanden bleven oorlog voeren","De Franse adel probeerde de regering omver te werpen"]),M("Wie werden vooral door de hongersnood getroffen?",["De armen","De rijke burgers","De directeuren","De officieren"]));
+C("a25_1",S("Wie sloeg de opstand van de adel neer?",["napoleon","napoleon bonaparte","bonaparte"]),M("Wat was hij toen?",["Een jonge officier (na enkele jaren werd hij generaal)","Koning","Directeur","Admiraal"]));
+C("a25_1",M("Wat voor bestuur kwam er na Napoleons machtsgreep in 1799?",["Een bestuur van één man","Een bestuur van vijf directeuren","Een democratisch parlement","Een koning uit de oude koningsfamilie"]),M("Dacht de bourgeoisie van het Directoire vooral aan wat goed was voor Frankrijk?",["Nee, vaak meer aan wat goed was voor henzelf","Ja, altijd aan Frankrijk"]));
+C("a25_1",M("Voelde de bourgeoisie van het Directoire iets voor democratische ideeën?",["Nee, niets","Ja, heel veel"]),S("Wat moest je betalen om te mogen stemmen?",["belasting","belastingen"]));
+
+F("a25_2","Napoleons nieuwe wetgeving heet de Code ___.",["napoleon"]);
+F("a25_2","De Code Napoléon is van het jaar ___.",["1804"]);
+F("a25_2","Een belangrijk punt van de Code Napoléon: iedereen was ___ voor de wet.",["gelijk"]);
+F("a25_2","Een rechtszaak moest ___ zijn.",["openbaar"]);
+F("a25_2","De beschuldigde kreeg de hulp van een ___.",["advocaat"]);
+F("a25_2","Het oordeel 'schuldig of niet' werd uitgesproken door een ___ van burgers.",["jury"]);
+F("a25_2","De beschuldigde mocht ___ meebrengen om zich te verdedigen.",["getuigen"]);
+F("a25_2","Voor dezelfde misdaad moest iedereen dezelfde ___ krijgen.",["straf"]);
+C("a25_2",M("Welk revolutionair ideaal wilde Napoleon NIET?",["Een parlement en algemeen kiesrecht","Gelijkheid voor de wet","Openbare rechtszaken","Banen voor iedereen die bekwaam genoeg is"]),M("Wat gebeurde er met mensen die kritiek hadden op Napoleons bestuur?",["Ze kregen zware straffen","Ze kregen een plek in het parlement","Ze werden genegeerd","Ze werden minister"]));
+C("a25_2",M("Waar is Napoleon in de geschiedenis vooral om bekend?",["Als grote veroveraar","Als schrijver","Als kunstschilder","Als verlichter"]),M("Wat deed hij in de landen die hij veroverde?",["Hij veranderde de wetgeving","Hij schafte de rechtspraak af","Hij gaf alle macht aan de adel","Hij liet alles bij het oude"]));
+C("a25_2",M("Mocht je onder de Code Napoléon gevangengezet worden zonder rechtszaak?",["Nee","Ja"]),M("Hoe was dat vroeger?",["Je kon in het gevang worden gezet zonder ooit de kans te krijgen je te verdedigen","Je kreeg altijd een advocaat","Er waren geen gevangenissen","Een jury besliste altijd"]));
+C("a25_2",M("Verdween alle ongelijkheid door de Code Napoléon?",["Nee, er bleef nog veel ongelijkheid bestaan","Ja, iedereen werd helemaal gelijk"]),M("Mocht je worden voorgetrokken als je meer bezit had of van adel was?",["Nee","Ja"]));
+
+F("a25_3","Napoleon werd in het begin door velen ___ ontvangen.",["enthousiast"]);
+F("a25_3","Napoleon benoemde overal in Europa ___ en vrienden tot koning.",["familieleden","familie"]);
+F("a25_3","In ___ werden Napoleon en zijn soldaten door de legers van een groot aantal staten verslagen.",["1814"]);
+F("a25_3","Napoleon werd gevangengezet op het eiland ___.",["elba"]);
+F("a25_3","Bij ___ werd Napoleon voor de laatste keer verslagen.",["waterloo"]);
+F("a25_3","De slag bij Waterloo was in het jaar ___.",["1815"]);
+F("a25_3","De onderworpen volken moesten ___ leveren voor Napoleons oorlogen.",["troepen","soldaten"]);
+C("a25_3",M("Waarom moesten de koningen in Europa niets hebben van de ideeën van de Franse Revolutie?",["Ze waren bang hun macht kwijt te raken","Ze vonden de ideeën ouderwets","Ze waren het eens met Robespierre","Ze wilden zelf een republiek worden"]),M("Hoe dachten veel burgers in Europa erover?",["Ze hadden bewondering voor de revolutie","Ze waren er fel tegen","Ze hadden er nooit van gehoord","Ze steunden hun koningen"]));
+C("a25_3",M("Welke last legde Napoleon de onderworpen volken NIET op?",["Ze moesten de Code Napoléon afschaffen","Ze moesten veel belasting betalen","Ze moesten troepen leveren","Ze kregen familieleden van Napoleon als koning"]),S("Waar waren de onderworpen volken wél blij mee? De Code ___",["napoleon"]));
+C("a25_3",M("Wat deed Napoleon nadat hij op Elba gevangen was gezet?",["Hij ontsnapte en was korte tijd weer heerser van Frankrijk","Hij bleef er tot zijn dood","Hij schreef de Code Napoléon","Hij trok Rusland binnen"]),S("Waar werd hij daarna definitief verslagen?",["waterloo"]));
+
+F("a25_4","Na Napoleon kwamen de vorsten van vóór de revolutie of hun ___ bijna overal weer op de troon.",["erfgenamen"]);
+F("a25_4","In de meeste Europese landen kwamen er ___ waardoor de macht van de koningen kleiner werd.",["grondwetten","grondwet"]);
+F("a25_4","De koningen moesten hun macht delen met een ___.",["parlement"]);
+F("a25_4","De volksvertegenwoordigers werden gekozen met ___ kiesrecht.",["beperkt"]);
+F("a25_4","De Verklaring van de Rechten van de Mens en de ___ werd uitgangspunt voor veel grondwetten.",["burger"]);
+F("a25_4","Door de scheiding van Kerk en staat kwam er vrijheid van ___ voor alle inwoners.",["godsdienst","religie"]);
+C("a25_4",M("Wie waren er in die parlementen vertegenwoordigd?",["Alleen de bourgeoisie en de adel","Iedereen","Alleen boeren en arbeiders","Alleen de geestelijkheid"]),S("Welke hervorming van Napoleon bleef bestaan? De Code ___",["napoleon"]));
+C("a25_4",M("Voor welke organisaties werd de Verklaring van de Rechten van de Mens en de Burger later ook een uitgangspunt?",["De Verenigde Naties en de Europese Unie","De NAVO en de FIFA","Het Rode Kruis en de VOC","De Hanze en de paus"]),S("Wat kwam er in veel landen min of meer tussen Kerk en staat?",["scheiding","een scheiding"]));
+C("a25_4",M("Werd het na Napoleon weer helemaal zoals vroeger?",["Nee","Ja"]),M("Waardoor werd de macht van de koningen kleiner?",["Door grondwetten","Door de Terreur","Door de Kerk","Door de guillotine"]));
+
+
+/* ============ INZICHTVRAGEN ============
+ I = inzichtvraag (waarom, stelling, verband, bron) in stappen; SORTS = indelen; CAUSAL = oorzaak-gevolgketen op volgorde */
+const I=(a,lab,...steps)=>Q.push({type:"chain",ins:true,lab,a,steps});
+const JN=["Juist","Onjuist"],NJ=["Onjuist","Juist"];
+
+/* §2.3 */
+I("a23_2","Waarom?",M("Wat was de directe aanleiding om de Staten-Generaal bijeen te roepen?",["Geldgebrek: de edelen weigerden een nieuwe belasting zonder goedkeuring van de Staten-Generaal","De ideeën van de Verlichting","De klachten van de boeren over de adel","Het slechte ambtenarenapparaat"],"De dieper liggende oorzaken werden pas zichtbaar in de Cahiers; de aanleiding was het geldprobleem."),M("Waarom zijn de Cahiers zo belangrijk om de revolutie te begrijpen?",["Ze laten de dieper liggende oorzaken zien: de klachten van gewone Fransen","Ze bevatten de nieuwe grondwet","Ze waren geschreven door de koning","Ze vertellen hoe de Bastille werd bestormd"]));
+I("a23_2","Stelling",M("Stelling: de edelen zorgden er zelf voor dat de Staten-Generaal bijeenkwam.",JN),M("Waarom wilden zij dat?",["Ze dachten dat ze de stemming over de nieuwe belasting zouden winnen","Ze wilden de Derde Stand meer macht geven","Ze wilden de koning afzetten","Ze wilden de Verlichting verbieden"]));
+I("a23_2","Verband leggen",M("Waarom kwam juist de stadsbevolking door de mislukte oogst in de problemen?",["Stedelingen verbouwden zelf geen voedsel en moesten van een laag loon steeds duurder brood kopen","De koning verhoogde in de steden de belasting op brood","De adel nam het graan uit de steden mee","In de steden waren geen bakkers"]),M("Welke uitspraak past het best bij het boek?",["De slechte oogst maakte de problemen erger, maar er waren ook dieper liggende oorzaken","De slechte oogst was de enige oorzaak van de revolutie","De oogst had niets met de revolutie te maken","Alleen de Verlichting veroorzaakte de revolutie"]));
+I("a23_3","Stelling",M("Stelling: de geestelijken deden niets voor de samenleving.",NJ),M("Waarom is dat zo?",["Ze verzorgden een groot deel van het onderwijs en hielpen de armen","Ze betaalden de meeste belasting","Ze werkten in de nijverheid","Ze verdedigden het land als soldaat"]));
+I("a23_4","Waarom?",M("Waarom vonden veel Fransen de voorrechten van geestelijkheid en adel oneerlijk? Kies de beste redenering.",["Een heel kleine groep (samen ± 2,5%) bezat ± 30% van het land, maar betaalde (bijna) geen belasting","Geestelijkheid en adel waren met veel meer mensen dan de Derde Stand","De geestelijken deden niets voor de samenleving","De adel had geen enkele functie in het land"]),M("Wie moest daardoor de belasting vooral opbrengen?",["De Derde Stand: burgers en boeren","De koning","De Kerk","De adel"]));
+I("a23_6","Verband leggen",M("Welke groep had er het meeste belang bij dat hoge functies niet meer alleen voor edelen waren?",["De bourgeoisie","De werklieden","De boeren","De hoge geestelijken"]),M("Waarom?",["Rijke burgers mochten die functies niet uitoefenen, alleen edelen mochten dat","Ze wilden minder hard werken","Ze wilden meer grond","Ze wilden de Kerk afschaffen"]));
+I("a23_7","Oorzaak en gevolg",M("De koning verkocht hoge functies aan wie het meeste geld bood. Welk gevolg beschrijft het boek?",["Ongeschikte mensen kregen hoge functies en het bestuur werkte slecht","De schatkist raakte voorgoed vol","De bourgeoisie kreeg alle macht","De adel werd armer"]),M("Waarom was slecht bestuur in Frankrijk extra schadelijk?",["De koning had als enige de macht, dus niemand kon zijn fouten tegenhouden","Er was een sterk parlement dat alles blokkeerde","De Kerk bestuurde mee","Er waren te veel ambtenaren"]));
+I("a23_8","Waarom?",M("Waarom waren de ideeën van de Verlichting gevaarlijk voor het Oude Regime?",["Ideeën als gelijkheid en het volk als hoogste macht gingen in tegen de alleenmacht van de koning en de standen","De verlichters wilden een sterkere koning","De verlichters steunden de voorrechten van de Kerk","De verlichters wilden de censuur strenger maken"]),M("Welke klacht uit de Cahiers past het best bij de Verlichting?",["De bourgeoisie wilde vrijheid van meningsuiting en drukpers","De boeren wilden meer grond","De werklieden wilden hogere lonen","De edelen wilden minder belasting"]));
+I("a23_8","Waarom?",M("Waarom schreven verlichters hun kritiek in verhalen over bijvoorbeeld Perzen of Chinezen?",["Het leek over een ander land te gaan, maar lezers begrepen dat Frankrijk bedoeld werd; zo ontliepen ze de censuur","Ze wisten weinig van Frankrijk","De koning hield van verhalen over Perzië","Ze wilden reizen populair maken"]),M("Wat laat het zien dat de censuur soms meeviel?",["Veel ambtenaren vonden sommige ideeën van de verlichters helemaal niet slecht","De koning las nooit boeken","Alle boeken werden in Frankrijk gedrukt","De Kerk steunde de verlichters"]));
+I("a23_1","Verband leggen",M("Welk voorbeeld laat het best zien dat het Oude Regime ongelijk was?",["Edelen betaalden bijna geen belasting, burgers en boeren wel","De koning had een paleis","Er waren drie standen met elk een eigen kleur","Iedere stand had één stem"]),M("En welk voorbeeld laat onvrijheid zien?",["Wie kritiek gaf op Kerk of koning kon in de gevangenis komen","Boeren mochten een deel van de oogst houden","De Kerk verzorgde onderwijs","Er was een Staten-Generaal"]));
+I("a23_5","Waarom?",M("De meeste boeren waren na de Middeleeuwen vrij. Waarom voelden ze zich toch niet vrij?",["Ze moesten nog middeleeuwse verplichtingen aan de adel nakomen en eerst de heer betalen","Ze mochten niet verhuizen","Ze moesten in het leger dienen","Ze mochten niet trouwen"]),M("Welke groep had dus het meeste voordeel van die verplichtingen?",["De adel","De koning","De bourgeoisie","De werklieden"]));
+
+/* §2.4 */
+I("a24_c1","Waarom?",M("Waarom was de manier van stemmen (per stand of per persoon) zo belangrijk?",["Per stand konden geestelijkheid en adel samen de Derde Stand overstemmen; per persoon kon de Derde Stand een meerderheid krijgen","Per persoon duurde het stemmen korter","Per stand mocht de koning niet meestemmen","Het maakte niets uit"]),M("Welk idee van de Verlichting zie je terug in 'iedereen stemt voor zichzelf'?",["Gelijkheid","Censuur","Alleenheerschappij","Voorrechten"]));
+I("a24_c1","Waarom?",M("Waarom was het een revolutionaire daad dat de Derde Stand zich Nationale Vergadering noemde?",["Ze zeiden het hele volk te vertegenwoordigen en wilden de macht van de koning beperken met een grondwet","Ze wilden de koning meer macht geven","Ze wilden alleen over belasting praten","Ze sloten zich aan bij de adel"]),M("Welk idee van de Verlichting zie je hierin terug?",["Het volk is de hoogste macht in de staat","De koning heeft alle macht","De Kerk bepaalt wat goed is","Iedere stand heeft zijn eigen rechten"]));
+I("a24_c1","Waarom?",M("'Wij gaan pas uiteen als we hier op de punt van de bajonet uit worden gedreven.' Wat laat deze uitspraak zien?",["De afgevaardigden lieten zich niet meer door de koning wegsturen; alleen geweld kon hen verdrijven","De afgevaardigden wilden een leger oprichten","De afgevaardigden waren bang en wilden naar huis","De afgevaardigden steunden de koning"]),M("Hoe veranderde de strijd daarna?",["Het werd de Derde Stand tegen de koning en de adel","Het werd de koning tegen de adel","Het werd Frankrijk tegen Oostenrijk","Het werd de Kerk tegen de adel"]));
+I("a24_c2","Oorzaak en gevolg",M("Waarom wordt de val van de Bastille als keerpunt gezien?",["Het gewone volk greep in: de koning stuurde zijn soldaten weg en de Nationale Vergadering was gered","De koning werd die dag afgezet","De Terreur begon die dag","Napoleon kwam die dag aan de macht"]),M("Welke groep bleek op 14 juli 1789 een nieuwe macht in de revolutie te zijn?",["Het gewone volk van Parijs","De adel","De hoge geestelijken","Het buitenlandse leger"]));
+I("a24_c3","Oorzaak en gevolg",M("Wat was de oorzaak van de boerenopstand in 1789?",["Paniek door het gerucht dat edelen soldaten verzamelden, en haat tegen de adel","De boeren wilden in Parijs gaan wonen","De koning riep de boeren op","De Kerk verbood de oogst"]),M("Wat was het gevolg?",["De adel moest afstand doen van zijn voorrechten","De boeren kregen kiesrecht","De koning vluchtte","De Bastille werd bestormd"]));
+I("a24_c3","Verband leggen",M("Welke klacht van de boeren uit §2.3 werd in de nacht van 4 op 5 augustus 1789 (deels) opgelost?",["De verplichtingen aan de adel","Het lage loon in de nijverheid","Het gebrek aan vrijheid van drukpers","De koopbare functies"]),M("Waarom keurde de koning het besluit uiteindelijk toch goed?",["Hij moest naar Parijs verhuizen en was bang voor nieuwe problemen","Hij was het er altijd al mee eens","De paus vroeg het","De edelen wilden het zelf"]));
+I("a24_1","Verband leggen",M("Welke klacht van de bourgeoisie uit §2.3 werd door artikel XI van de Verklaring opgelost?",["Er was geen vrijheid van meningsuiting en drukpers","Ze betaalden te veel belasting","Ze werkten onder onveilige omstandigheden","Ze hadden te weinig grond"]),M("En welke klacht werd opgelost door 'alle burgers zijn benoembaar voor alle ambten' (artikel VI)?",["Alleen edelen mochten hoge functies krijgen","Het loon was te laag","De oogst was mislukt","De koning bestuurde slecht"]));
+I("a24_1","Stelling",M("Stelling: de hervormingen van 1789–1791 maakten alle Fransen gelijk.",NJ),M("Welk argument past daarbij?",["Alleen mannen met bezit kregen kiesrecht, arme boeren konden geen kerkgrond kopen en arbeiders mochten niet staken","Iedereen kreeg kiesrecht","De adel hield al zijn voorrechten","De koning kreeg alle macht terug"]));
+I("a24_1","Waarom?",M("Wie had het meeste voordeel van de revolutie van 1789–1791?",["De rijke burgers (bourgeoisie)","De arme boeren","De arbeiders","De geestelijkheid"]),M("Hoe kun je dat verklaren?",["In de Nationale Vergadering had de gegoede burgerij de meeste macht","De koning gaf hun alles","De boeren hadden geen interesse","De adel had het zo geregeld"]));
+I("a24_c4","Verband leggen",M("Waarom past de doodstraf voor Olympe de Gouges slecht bij artikel I van de Verklaring?",["Artikel I zegt dat mensen vrij en gelijk in rechten zijn, maar dat gold toen niet voor vrouwen","Artikel I gaat over de koning","Artikel I verbiedt kiesrecht","Artikel I zegt dat vrouwen geen rechten hebben"]),M("Wat laat dit zien over 'gelijke rechten' in 1789?",["Men dacht daarbij lange tijd alleen aan (een deel van de) mannen","Iedereen was echt gelijk","Vrouwen hadden meer rechten dan mannen","Gelijke rechten bestonden toen niet als idee"]));
+I("a24_c4","Stelling",M("Stelling: het recht op onderwijs stond al in de Verklaring van 1789.",NJ),M("Wat leer je daaruit over mensenrechten?",["Welke rechten mensen belangrijk vinden, verandert in de loop van de tijd","Mensenrechten veranderen nooit","Mensenrechten gelden alleen in Frankrijk","Mensenrechten zijn door Napoleon bedacht"]));
+I("a24_5","Verband leggen",M("Welk artikel van de Verklaring werd tijdens de Terreur het duidelijkst geschonden?",["Artikel IX: onschuldig tot het tegendeel bewezen is","Artikel VI: de wet is de wil van het volk","Artikel III: gezag alleen met toestemming van het volk","Artikel IV: vrijheid is doen wat anderen niet schaadt"]),M("Waarom?",["Beschuldigden kregen nauwelijks de kans zich te verdedigen en kregen bijna altijd de doodstraf","Er werden te weinig mensen gearresteerd","De koning besliste over de straffen","Er waren geen rechtbanken meer in Parijs"]));
+I("a24_2","Oorzaak en gevolg",M("Waarom maakte de mislukte vlucht van de koning zijn positie veel zwakker?",["Het leek alsof hij met de vijanden van de revolutie in het buitenland samenwerkte","Hij raakte gewond","Hij verloor zijn paleis in Versailles","De adel keerde zich tegen hem"]),M("Welke beschuldiging tegen Lodewijk in 1793 past daarbij?",["Landverraad","Diefstal","Belastingontduiking","Moord"]));
+I("a24_2","Waarom?",M("Waarom keerden ook Engeland, de Republiek en andere landen zich na de executie van Lodewijk XVI tegen Frankrijk?",["Hun vorsten waren bang dat de revolutie ook naar hun land zou komen","Ze wilden Frankrijk veroveren voor de paus","Ze waren het eens met Robespierre","Frankrijk had hen de oorlog verklaard om koloniën"]),M("Welke groep in Frankrijk had daar baat bij?",["De reactionairen","De radicalen","De arme Parijzenaars","De Nationale Vergadering"]));
+I("a24_6","Verband leggen",M("Officier kon je in 1793 alleen worden als je bekwaam was. Wat is het verschil met het Oude Regime?",["Vroeger kregen edelen die functies vanwege hun afkomst","Vroeger waren er geen officieren","Vroeger kozen soldaten hun officieren","Er was geen verschil"]),M("Waarom won het Franse leger vaker?",["Het was groter door de dienstplicht en beter georganiseerd","Het had betere kanonnen uit Engeland","De vijanden vochten niet","De koning leidde het leger"]));
+I("a24_8","Waarom?",M("Waarom keerde de Terreur zich uiteindelijk tegen Robespierre zelf?",["Iedereen kon zomaar beschuldigd worden, ook radicalen; daardoor werden ook zijn medestanders bang","Het buitenland eiste zijn dood","De koning kwam terug","Hij had de oorlog verloren"]),M("Wie kreeg na de val van Robespierre de macht?",["De bourgeoisie (het Directoire)","De koning","De arme Parijzenaars","De adel"]));
+I("a24_4","Waarom?",M("Waarom was de steun van de arme Parijzenaars zo belangrijk voor de radicalen?",["Met duizenden gewapende Parijzenaars konden ze de gematigden in het parlement onder druk zetten","De Parijzenaars betaalden de meeste belasting","De Parijzenaars waren allemaal soldaat","Alleen Parijzenaars mochten stemmen"]),M("Wat zegt dat over hoe de radicalen aan de macht kwamen?",["Met dreiging van geweld, niet door een eerlijke stemming","Door verkiezingen met algemeen kiesrecht","Doordat de koning hen benoemde","Door een verdrag met Oostenrijk"]));
+
+/* §2.5 */
+I("a25_1","Waarom?",M("Waarom kon Napoleon in 1799 zo makkelijk de macht grijpen?",["Het Directoire had grote problemen (honger, oorlog, opstand) en Napoleon had de steun van zijn troepen","Hij werd door het volk gekozen","De koning benoemde hem","De radicalen vroegen hem"]),M("Wat veranderde er in het bestuur?",["Er kwam een bestuur van één man","Er kwamen vijf directeuren","Er kwam algemeen kiesrecht","De koning kwam terug"]));
+I("a25_1","Stelling",M("Stelling: onder het Directoire werd Frankrijk democratischer dan in de tijd van de radicalen.",NJ),M("Welk argument past daarbij?",["Alleen wie genoeg belasting betaalde mocht stemmen; de plannen voor kiesrecht voor iedereen verdwenen","Iedereen mocht stemmen","Er kwam een koning terug","De Terreur ging gewoon door"]));
+I("a25_2","Stelling",M("Stelling: Napoleon was een echte voortzetter van de Franse Revolutie.",["Deels juist: hij voerde gelijkheid voor de wet in, maar geen parlement, kiesrecht of vrijheid van meningsuiting","Helemaal juist: hij voerde alle idealen van de revolutie in","Helemaal onjuist: hij voerde niets van de revolutie in","Onjuist: hij herstelde het Oude Regime"]),M("Welke tegenstelling zie je bij Napoleon?",["Hij verspreidde revolutionaire ideeën, maar regeerde zelf als alleenheerser","Hij was eerst koning en later radicaal","Hij steunde de adel en de Kerk volledig","Hij was tegen elke verandering"]));
+I("a25_2","Verband leggen",M("Welke klacht uit 1789 loste de Code Napoléon op?",["De bourgeoisie mocht geen hoge functies krijgen: nu kon iedereen die bekwaam was een baan krijgen","De boeren wilden meer grond","De werklieden wilden hogere lonen","De bourgeoisie wilde vrijheid van drukpers"]),M("Welk artikel van de Verklaring van 1789 zie je terug in de Code Napoléon?",["Artikel VII: niemand mag buiten de wet om worden aangeklaagd en gevangengezet","Artikel XI: vrije uitwisseling van meningen","Artikel III: gezag alleen met toestemming van het volk","Artikel VI: alle burgers maken mee de wetten"]));
+I("a25_3","Waarom?",M("Waarom keerden de veroverde volken zich na een tijd tegen Napoleon?",["Ze moesten veel belasting betalen, soldaten leveren en kregen zijn familie als koning","Ze hadden een hekel aan de Code Napoléon","Napoleon voerde de Terreur in","Napoleon gaf hun land terug aan de adel"]),M("Waarom was Napoleon in het begin juist populair bij veel burgers in Europa?",["Ze bewonderden de Franse Revolutie en hoopten op verandering in hun eigen land","Ze waren bang voor hem","Hij was familie van hun koning","Hij beloofde hun meer grond"]));
+I("a25_4","Waarom?",M("De oude vorsten kwamen terug. Waarom zegt het boek toch dat het 'niet meer werd zoals vroeger'?",["Grondwetten beperkten de macht van de koningen en hervormingen zoals de Code Napoléon bleven bestaan","De koningen hadden nu meer macht","Er kwam overal algemeen kiesrecht","De adel kreeg zijn voorrechten terug"]),M("Waarom kun je zeggen dat de Franse Revolutie nu nog invloed heeft?",["De Verklaring van de Rechten van de Mens is een uitgangspunt voor de Verenigde Naties en de Europese Unie","Frankrijk heeft nog steeds een koning","De guillotine wordt nog gebruikt","Het Directoire bestaat nog"]));
+I("a25_4","Stelling",M("Stelling: na 1815 was er in Europa democratie zoals wij die nu kennen.",NJ),M("Welk argument past daarbij?",["Er was beperkt kiesrecht: alleen de bourgeoisie en de adel zaten in het parlement","Er waren helemaal geen parlementen","Iedereen mocht stemmen, ook vrouwen","Napoleon bleef aan de macht"]));
+I("a25_4","Verband leggen",M("Welk probleem uit het Oude Regime werd opgelost door de scheiding van Kerk en staat?",["De Kerk had veel macht in de staat (zoals censuur) en er was geen vrijheid van godsdienst","De boeren hadden te weinig grond","De schatkist was leeg","De koning verkocht functies"]),M("Wat was daarvan het gevolg?",["Vrijheid van godsdienst voor alle inwoners","De Kerk werd verboden","De Kerk kreeg al het land","Iedereen moest katholiek worden"]));
+I("a25_1","Verband leggen",M("Wat hadden de Terreur en het bestuur van Napoleon gemeen?",["In beide gevallen werden tegenstanders van de regering zwaar gestraft en was er geen vrijheid van meningsuiting","In beide gevallen was er algemeen kiesrecht","In beide gevallen regeerde een koning","In beide gevallen had de adel de macht"]),M("Welk verschil is er?",["Napoleon voerde met de Code Napoléon wel eerlijke, openbare rechtszaken in","Napoleon gebruikte de guillotine vaker","Tijdens de Terreur was er een jury van burgers","Er is geen verschil"]));
+
+/* extra oorzaak en gevolg §2.3 en §2.4 */
+I("a23_2","Oorzaak en gevolg",M("Wat was het gevolg van de vele oorlogen van de Franse koningen?",["De schatkist was bijna leeg","De adel werd armer","De boeren kregen meer grond","De Kerk verloor haar land"]),M("Wat wilde de koning daarom doen?",["De edelen veel meer belasting laten betalen","Nog een oorlog beginnen","De Staten-Generaal afschaffen","De boeren minder belasting laten betalen"]));
+I("a23_2","Oorzaak en gevolg",M("Waarom kregen in 1788 niet alleen de boeren het moeilijk?",["Door de slechte oogst stegen de broodprijzen, zodat ook veel stedelingen geen eten meer konden betalen","De adel verbood de handel in graan","De Kerk verhoogde de belasting in de steden","De koning sloot de markten"]),M("Welke stand had het daardoor het zwaarst?",["De Derde Stand","De Tweede Stand (adel)","De Eerste Stand (geestelijkheid)"]));
+I("a23_2","Oorzaak en gevolg",M("Wat was de oorzaak dat de koning de Staten-Generaal bijeenriep?",["De edelen protesteerden tegen de nieuwe belasting en eisten dat de Staten-Generaal toestemming gaf","Het volk had de Bastille bestormd","De verlichters vroegen erom","De boeren kwamen in opstand"]),M("Wat was een gevolg van het bijeenroepen?",["In alle gemeenten werden klachten opgeschreven, en zo werden de dieper liggende oorzaken zichtbaar","De schatkist was meteen weer vol","De adel betaalde voortaan alle belasting","De koning trad af"]));
+I("a23_6","Oorzaak en gevolg",M("Alleen edelen mochten hoge functies krijgen. Welk gevolg had dat voor de bourgeoisie?",["Rijke burgers voelden zich achtergesteld en klaagden daarover in de Cahiers","De bourgeoisie werd lid van de adel","De bourgeoisie hoefde geen belasting meer te betalen","De bourgeoisie verhuisde naar het platteland"]),M("Welke oorzaak uit de alinea over slecht bestuur maakte dat nog erger?",["Hoge functies gingen naar wie veel geld gaf, niet naar wie geschikt was","Er waren te weinig ambtenaren","Ambtenaren werden door het volk gekozen","De Kerk benoemde alle ambtenaren"]));
+I("a23_5","Oorzaak en gevolg",M("Wat gebeurde er met de boeren als de oogst slecht was?",["Ze moesten toch eerst de heer betalen, en wat overbleef was te weinig","De heer liet hen die keer niets betalen","De koning gaf hun geld","Ze mochten de oogst houden"]),M("Welke wens van de boeren volgde daar logisch uit?",["Afschaffing van de verplichtingen aan de adel","Vrijheid van drukpers","Hoge functies in het leger","Een eigen stem in de Kerk"]));
+I("a23_8","Oorzaak en gevolg",M("Wat was de oorzaak dat verlichters slimme manieren zochten om hun boeken uit te geven?",["Kerk en Staat oefenden censuur uit; kritiek kon een spreekverbod of gevangenisstraf opleveren","Boeken waren te duur","Niemand in Frankrijk kon lezen","De koning had alle drukkerijen gekocht"]),M("Wat was het gevolg?",["De ideeën van de Verlichting verspreidden zich toch","Alle verlichters zaten in de gevangenis","De censuur werd afgeschaft","De verlichters stopten met schrijven"]));
+I("a24_c1","Oorzaak en gevolg",M("Wat was de oorzaak dat de Derde Stand zichzelf tot Nationale Vergadering uitriep?",["De koning wilde per stand laten stemmen en alleen over geld praten","De koning vroeg de Derde Stand dat te doen","De Bastille was gevallen","Frankrijk was in oorlog met Oostenrijk"]),M("Wat was uiteindelijk het gevolg voor de koning?",["Hij moest toegeven, maar haalde op aanraden van de edelen troepen naar Parijs","Hij werd meteen afgezet","Hij vluchtte naar het buitenland","Hij kreeg meer macht"]));
+I("a24_c2","Oorzaak en gevolg",M("Wat was de oorzaak van de bestorming van de Bastille?",["Arme Parijzenaars waren bang voor de soldaten die de koning naar Parijs had gehaald","De koning had de Bastille aan de adel gegeven","De boeren hadden erom gevraagd","De Nationale Vergadering gaf het bevel"]),M("Welk gevolg had de val van de Bastille op het platteland?",["Er ging een gerucht rond dat edelen soldaten verzamelden, en de boeren raakten in paniek","De boeren kregen meteen grond","De boeren trokken naar Parijs","Er gebeurde niets"]));
+I("a24_2","Oorzaak en gevolg",M("Waarom viel Pruisen in 1792 Frankrijk binnen?",["Frankrijk had Oostenrijk de oorlog verklaard en Pruisen hielp Oostenrijk","Pruisen wilde de Code Napoléon invoeren","De koning had Pruisen om hulp gevraagd tegen de Bastille","Pruisen wilde de radicalen steunen"]),M("Wat was daarvan het gevolg in Parijs?",["Woedende revolutionairen bestormden het paleis en namen de koning gevangen","De koning kreeg meer macht","Parijs gaf zich over","Robespierre werd geëxecuteerd"]));
+I("a24_2","Oorzaak en gevolg",M("Wat was het gevolg van de terechtstelling van Lodewijk XVI?",["Ook Engeland, de Republiek, Spanje, Portugal en Zweden keerden zich tegen Frankrijk","Frankrijk sloot vrede met Oostenrijk","De adel kreeg haar voorrechten terug","Napoleon kwam aan de macht"]),M("Wat was daarvan weer het gevolg voor Frankrijk?",["Frankrijk werd begin 1793 van alle kanten aangevallen","Frankrijk kreeg een nieuwe koning","De Terreur hield op","Frankrijk werd rijker"]));
+I("a24_3","Oorzaak en gevolg",M("Waarom steunden veel boeren de reactionairen?",["Ze wilden niet in het buitenland vechten en vonden dat de regering te veel tegen de Kerk deed","Ze wilden kiesrecht voor iedereen","Ze wilden hogere lonen","Ze steunden Robespierre"]),M("Wat was het gevolg van al deze tegenstellingen?",["Er ontstond grote verdeeldheid onder de revolutionairen en de Fransen","Iedereen steunde de regering","De koning kreeg alle macht terug","De oorlog was meteen afgelopen"]));
+I("a24_6","Oorzaak en gevolg",M("Wat was het gevolg van de algemene dienstplicht?",["Frankrijk kreeg een groter leger dan zijn tegenstanders","Er waren minder soldaten nodig","De adel werd officier","Het leger werd kleiner maar beter betaald"]),M("En wat was daarvan weer het gevolg?",["De buitenlandse legers werden het land uitgedreven","Frankrijk verloor de oorlog","De Terreur begon","De koning kwam terug"]));
+I("a24_5","Oorzaak en gevolg",M("Wat was een gevolg van de Terreur voor de radicalen zelf?",["Ook radicalen kwamen onder de guillotine, waardoor ook veel radicalen een einde wilden","De radicalen werden steeds populairder","De radicalen kregen steun van de koning","De radicalen werden allemaal rijk"]),M("Wat volgde daarop in juli 1794?",["Robespierre en zijn aanhangers werden geëxecuteerd","Lodewijk XVI werd terechtgesteld","Napoleon greep de macht","De Bastille werd bestormd"]));
+I("a24_4","Oorzaak en gevolg",M("Wat was de oorzaak dat de radicalen in juni 1793 de meerderheid kregen?",["Gewapende Parijzenaars omsingelden het parlement en de gematigden werden gearresteerd","De gematigden traden vrijwillig af","De koning benoemde de radicalen","Er waren verkiezingen met algemeen kiesrecht"]),M("Wat was het gevolg van de radicale meerderheid?",["De radicalen begonnen de Terreur tegen de vijanden van de revolutie","De koning kwam terug","De adel kreeg zijn voorrechten terug","De oorlog stopte"]));
+
+const SORTS=[
+ {q:"Is dit een oorzaak of een gevolg van het bijeenroepen van de Staten-Generaal?",cats:["Oorzaak","Gevolg"],items:[
+  ["De schatkist is bijna leeg door de vele oorlogen.",0,"a23_2"],["De edelen protesteren tegen de nieuwe belasting.",0,"a23_2"],["De oogst is mislukt en de broodprijzen stijgen.",0,"a23_2"],["De edelen denken dat ze de stemming zullen winnen.",0,"a23_2"],
+  ["In alle gemeenten worden klachten opgeschreven in Cahiers.",1,"a23_2"],["De dieper liggende oorzaken van de onvrede worden zichtbaar.",1,"a23_2"],["De Derde Stand roept zichzelf uit tot Nationale Vergadering.",1,"a24_c1"]]},
+ {q:"Is dit een oorzaak of een gevolg van de bestorming van de Bastille?",cats:["Oorzaak","Gevolg"],items:[
+  ["De koning laat troepen naar de rand van Parijs komen.",0,"a24_c1"],["Arme Parijzenaars zijn bang voor de soldaten.",0,"a24_c2"],["De strijd gaat nu tussen de Derde Stand en de koning met de adel.",0,"a24_c1"],
+  ["De koning stuurt de soldaten weg.",1,"a24_c2"],["Veel edelen vluchten het land uit.",1,"a24_c2"],["De Nationale Vergadering is gered.",1,"a24_c2"],["Op het platteland raken de boeren in paniek.",1,"a24_c3"]]},
+ {q:"Is dit een oorzaak of een gevolg van de oorlog die Frankrijk in 1792 begon?",cats:["Oorzaak","Gevolg"],items:[
+  ["De vlucht van de koning mislukt en de angst voor een buitenlandse aanval groeit.",0,"a24_2"],["De regering wil een einde maken aan de verdeeldheid onder de Fransen.",0,"a24_2"],["De regering wil dat andere volken dezelfde rechten krijgen als de Fransen.",0,"a24_2"],
+  ["Pruisische en Oostenrijkse troepen vallen Frankrijk binnen.",1,"a24_2"],["Revolutionairen bestormen het paleis van de koning.",1,"a24_2"],["De koning wordt afgezet en Frankrijk wordt een republiek.",1,"a24_2"]]},
+ {q:"Is dit een oorzaak of een gevolg van de Terreur?",cats:["Oorzaak","Gevolg"],items:[
+  ["De radicalen vinden dat vijanden van de revolutie terechtgesteld moeten worden.",0,"a24_5"],["De radicalen krijgen de meerderheid in de Nationale Vergadering.",0,"a24_4"],["Voor de radicalen is iedereen die het niet met hen eens is een vijand.",0,"a24_5"],
+  ["Meer dan 13.000 mensen worden tot de guillotine veroordeeld.",1,"a24_5"],["Ook radicalen komen onder de guillotine.",1,"a24_8"],["Gematigden én radicalen willen dat de Terreur stopt.",1,"a24_8"],["Robespierre wordt geëxecuteerd.",1,"a24_8"]]},
+ {q:"Is dit een oorzaak of een gevolg van het besluit dat de adel zijn voorrechten moest opgeven (augustus 1789)?",cats:["Oorzaak","Gevolg"],items:[
+  ["Het gerucht gaat dat edelen soldaten verzamelen om boeren te vermoorden.",0,"a24_c3"],["Boeren plunderen de landgoederen van edelen.",0,"a24_c3"],["De haat tegen de adel is groot.",0,"a24_c3"],
+  ["De koning wordt gedwongen naar Parijs te verhuizen.",1,"a24_c3"],["Edelen mogen geen recht meer spreken op hun landgoederen.",1,"a24_1"],["Edelen mogen geen belasting meer heffen.",1,"a24_1"]]},
+ {q:"Bij welke groep hoort deze klacht uit de Cahiers?",cats:["Boeren","Werklieden in de stad","Bourgeoisie"],items:[
+  ["Wij willen meer grond.",0,"a23_5"],["We moeten ons koren nog steeds laten malen in de molen van de heer.",0,"a23_5"],["Als de oogst slecht is, moeten we toch eerst de heer betalen.",0,"a23_5"],
+  ["Ons loon is te laag om eten, kleding en een huis te betalen.",1,"a23_6"],["We werken lang onder ongezonde en onveilige omstandigheden.",1,"a23_6"],
+  ["Wij mogen geen officier of minister worden, alleen edelen mogen dat.",2,"a23_6"],["Wij willen vrijheid van drukpers.",2,"a23_6"],["Wij betalen veel belasting, terwijl adel en geestelijkheid bijna niets betalen.",2,"a23_6"]]},
+ {q:"Bij welke oorzaak van de Franse Revolutie hoort dit?",cats:["Voorrechten van geestelijkheid en adel","Klachten van boeren en stedelingen","Slecht bestuur","Invloed van de Verlichting"],items:[
+  ["De Kerk bepaalde zelf hoeveel geld ze aan de staat gaf.",0,"a23_3"],["Edelen werden bisschop, minister of officier.",0,"a23_4"],
+  ["Boeren moesten hun druiven persen in de wijnpers van hun heer.",1,"a23_5"],["Werklieden verdienden te weinig om eten te kopen.",1,"a23_6"],
+  ["Hoge functies konden bij de koning worden gekocht.",2,"a23_7"],["Veel hoge ambtenaren leverden slecht werk.",2,"a23_7"],
+  ["Schrijvers verstopten hun kritiek in verhalen over Perzen.",3,"a23_8"],["Het volk moet de hoogste macht in de staat hebben.",3,"a23_8"]]},
+ {q:"Is dit een kenmerk van het Oude Regime of een idee van de Verlichting?",cats:["Kenmerk van het Oude Regime","Idee van de Verlichting"],items:[
+  ["Alle macht ligt bij de koning.",0,"a23_1"],["De samenleving is verdeeld in standen met verschillende rechten.",0,"a23_1"],["Kerk en Staat houden toezicht op alles wat gedrukt wordt.",0,"a23_8"],
+  ["Het volk heeft de hoogste macht in de staat.",1,"a23_8"],["Vrijheid en gelijkheid voor iedereen.",1,"a23_8"],["Iedereen moet zijn mening mogen geven.",1,"a23_8"]]},
+ {q:"Wie zou dit zeggen of willen?",cats:["Reactionairen","Gematigden","Radicalen"],items:[
+  ["De hervormingen zijn veel te ver gegaan.",0,"a24_3"],["Wij willen onze voorrechten terug.",0,"a24_3"],["De regering neemt te veel maatregelen tegen de Kerk.",0,"a24_3"],
+  ["Alleen mannen met bezit mogen stemmen.",1,"a24_1"],["De macht van de koning wordt beperkt door een grondwet, maar hij blijft koning.",1,"a24_1"],
+  ["Kiesrecht voor iedereen!",2,"a24_3"],["Hogere lonen en lagere prijzen!",2,"a24_3"],["Vijanden van de revolutie moeten worden terechtgesteld.",2,"a24_5"]]},
+ {q:"Had deze groep voordeel of nadeel van de hervormingen van 1789–1791?",cats:["Vooral voordeel","Vooral nadeel"],items:[
+  ["De bourgeoisie en de rijke boeren",0,"a24_1"],["Zakenlieden",0,"a24_1"],["Mannen met bezit (die kiesrecht kregen)",0,"a24_1"],
+  ["Arme boeren (die geen kerkgrond konden kopen)",1,"a24_1"],["Arbeiders",1,"a24_1"],["De geestelijkheid",1,"a24_1"],["De adel",1,"a24_c3"]]},
+ {q:"Hoort dit bij de mensenrechten van 1789 of is het later toegevoegd?",cats:["Al in de Verklaring van 1789","Later toegevoegd"],items:[
+  ["Vrijheid van meningsuiting",0,"a24_c4"],["Onschuldig tot het tegendeel bewezen is",0,"a24_c4"],["Gelijkheid voor de wet",0,"a24_c4"],["Recht op eigendom",0,"a24_c4"],
+  ["Recht op onderwijs",1,"a24_c4"],["Recht op werk",1,"a24_c4"],["Recht op woonruimte",1,"a24_c4"],["Recht op een minimuminkomen",1,"a24_c4"]]},
+ {q:"Voerde Napoleon dit idee van de Franse Revolutie in of niet?",cats:["Wel ingevoerd","Niet ingevoerd"],items:[
+  ["Iedereen is gelijk voor de wet",0,"a25_2"],["Rechtszaken zijn openbaar",0,"a25_2"],["Een jury van burgers bepaalt of iemand schuldig is",0,"a25_2"],["Banen voor iedereen die bekwaam genoeg is",0,"a25_2"],
+  ["Een parlement",1,"a25_2"],["Algemeen kiesrecht",1,"a25_2"],["Vrijheid van meningsuiting voor tegenstanders",1,"a25_2"]]},
+ {q:"Wie zou dit zeggen?",cats:["Een Europese koning","Een Europese burger in het begin","Een onderworpen volk na een paar jaar"],items:[
+  ["Die revolutionaire ideeën kosten ons onze macht.",0,"a25_3"],["Ik wil de oude orde herstellen.",0,"a25_3"],
+  ["Ik hoop dat ook bij ons veel verandert!",1,"a25_3"],["Leve vrijheid en gelijkheid, net als in Frankrijk!",1,"a25_3"],
+  ["We moeten soldaten leveren en veel belasting betalen.",2,"a25_3"],["De broer van Napoleon is nu onze koning; wij hebben niets te zeggen.",2,"a25_3"]]},
+ {q:"In welke periode hoort dit?",cats:["Oude Regime","Terreur","Directoire","Napoleon"],items:[
+  ["Hoge functies zijn te koop.",0,"a23_7"],["Kerk en Staat houden censuur.",0,"a23_8"],
+  ["Massale executies met de guillotine.",1,"a24_5"],["Robespierre heeft de leiding.",1,"a24_4"],
+  ["Vijf directeuren besturen het land.",2,"a25_1"],["Stemmen mag alleen wie genoeg belasting betaalt; de rijke burgers hebben de macht.",2,"a25_1"],
+  ["Eén man bestuurt het land en voert de Code in.",3,"a25_2"],["Familieleden worden koning in veroverde landen.",3,"a25_3"]]}
+];
+
+const CAUSAL=[
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De koning wil de edelen meer belasting laten betalen.",a:"a23_2"},{t:"De edelen protesteren.",a:"a23_2"},{t:"De koning roept de Staten-Generaal bijeen.",a:"a23_2"},{t:"In alle gemeenten worden klachten opgeschreven in Cahiers.",a:"a23_2"},{t:"In de Cahiers worden zes dieper liggende oorzaken zichtbaar.",a:"a23_2"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De koning heeft als enige de macht in Frankrijk.",a:"a23_7"},{t:"De koning verkoopt hoge functies aan wie veel geld geeft.",a:"a23_7"},{t:"Ongeschikte mensen krijgen hoge functies.",a:"a23_7"},{t:"Het ambtenarenapparaat werkt slecht.",a:"a23_7"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"Verlichters hebben kritiek op de Franse regering.",a:"a23_8"},{t:"Kerk en Staat oefenen censuur uit.",a:"a23_8"},{t:"Verlichters verstoppen hun kritiek in verhalen over andere volken.",a:"a23_8"},{t:"De ideeën van de Verlichting verspreiden zich toch.",a:"a23_8"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De oogst mislukt.",a:"a23_5"},{t:"De boeren moeten toch eerst hun heer betalen.",a:"a23_5"},{t:"Wat de boeren overhouden, is te weinig om van te leven.",a:"a23_5"},{t:"De boeren klagen in de Cahiers over hun verplichtingen aan de adel.",a:"a23_5"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De koning wil per stand laten stemmen.",a:"a24_c1"},{t:"De Derde Stand roept zichzelf uit tot Nationale Vergadering.",a:"a24_c1"},{t:"De koning laat de vergaderzaal afsluiten.",a:"a24_c1"},{t:"De afgevaardigden vergaderen in een kaatsbaan en weigeren uiteen te gaan.",a:"a24_c1"},{t:"De koning geeft toe.",a:"a24_c1"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De Kerk raakt haar grond kwijt.",a:"a24_1"},{t:"De grond van de Kerk wordt te koop aangeboden.",a:"a24_1"},{t:"De bourgeoisie en rijke boeren kopen de grond.",a:"a24_1"},{t:"Arme boeren blijven met lege handen achter.",a:"a24_1"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"Lodewijk XVI wordt beschuldigd van landverraad.",a:"a24_2"},{t:"Een kleine meerderheid veroordeelt hem ter dood.",a:"a24_2"},{t:"Lodewijk XVI wordt terechtgesteld.",a:"a24_2"},{t:"Andere landen schrikken en sluiten zich aan bij Oostenrijk en Pruisen.",a:"a24_2"},{t:"Frankrijk wordt van alle kanten aangevallen.",a:"a24_2"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De radicalen krijgen steun van de arme Parijzenaars.",a:"a24_4"},{t:"80.000 gewapende Parijzenaars omsingelen het parlement.",a:"a24_4"},{t:"De gematigden worden gearresteerd.",a:"a24_4"},{t:"De radicalen hebben de meerderheid in de Nationale Vergadering.",a:"a24_4"},{t:"De radicalen beginnen de Terreur.",a:"a24_5"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"Frankrijk voert de algemene dienstplicht in.",a:"a24_6"},{t:"Frankrijk krijgt een groter leger dan zijn tegenstanders.",a:"a24_6"},{t:"Het Franse leger behaalt successen.",a:"a24_7"},{t:"De buitenlandse legers worden het land uitgedreven.",a:"a24_7"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De Franse koningen voeren veel oorlogen.",a:"a23_2"},{t:"De schatkist is bijna leeg.",a:"a23_2"},{t:"De koning wil de edelen veel meer belasting laten betalen.",a:"a23_2"},{t:"De edelen eisen dat de Staten-Generaal toestemming geeft.",a:"a23_2"},{t:"De Staten-Generaal wordt bijeengeroepen.",a:"a23_2"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De oogst mislukt.",a:"a23_2"},{t:"De broodprijzen stijgen sterk.",a:"a23_2"},{t:"Veel stedelingen kunnen geen eten meer betalen.",a:"a23_2"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De koning laat troepen naar de rand van Parijs komen.",a:"a24_c1"},{t:"Arme Parijzenaars worden bang voor de soldaten.",a:"a24_c2"},{t:"Parijzenaars bestormen de Bastille.",a:"a24_c2"},{t:"De koning stuurt de soldaten weg.",a:"a24_c2"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"Het gerucht gaat dat edelen soldaten verzamelen om boeren te vermoorden.",a:"a24_c3"},{t:"Boeren plunderen in paniek de landgoederen van edelen.",a:"a24_c3"},{t:"De Nationale Vergadering besluit dat de adel zijn voorrechten opgeeft.",a:"a24_c3"},{t:"De koning wordt gedwongen naar Parijs te verhuizen en keurt het besluit goed.",a:"a24_c3"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De vlucht van de koning mislukt.",a:"a24_2"},{t:"De angst voor een buitenlandse aanval groeit.",a:"a24_2"},{t:"Frankrijk verklaart Oostenrijk de oorlog.",a:"a24_2"},{t:"Pruisische en Oostenrijkse troepen vallen Frankrijk binnen.",a:"a24_2"},{t:"Woedende revolutionairen bestormen het paleis van de koning.",a:"a24_2"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"Tijdens de Terreur kan iedereen zomaar beschuldigd worden.",a:"a24_8"},{t:"Ook radicalen komen onder de guillotine.",a:"a24_8"},{t:"Gematigden én veel radicalen willen een einde aan de Terreur.",a:"a24_8"},{t:"Robespierre en zijn aanhangers worden buiten de wet gesteld en geëxecuteerd.",a:"a24_8"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"De Franse adel probeert de regering van het Directoire omver te werpen.",a:"a25_1"},{t:"De jonge officier Napoleon slaat de opstand neer.",a:"a25_1"},{t:"Napoleon wordt generaal.",a:"a25_1"},{t:"Gesteund door zijn troepen grijpt Napoleon de macht.",a:"a25_1"}]},
+ {q:"Zet deze oorzaken en gevolgen op volgorde: wat leidde tot wat?",items:[{t:"Napoleon verovert grote delen van Europa.",a:"a25_3"},{t:"De onderworpen volken moeten belasting betalen en soldaten leveren.",a:"a25_3"},{t:"De onderworpen volken willen Napoleon liever kwijt.",a:"a25_3"},{t:"Napoleon wordt verslagen en op Elba gevangengezet.",a:"a25_3"}]}
+].map(c=>({type:"seq",ins:true,q:c.q,items:c.items}));
+
+/* ============ TIJDLIJN voor vroeger/later en volgorde ============
+ lo/hi = plaats in de tijd. Gebeurtenissen waarvan de volgorde uit het boek niet zeker is, overlappen en worden niet met elkaar vergeleken. */
+const EV=[
+ {a:"a23_2",lo:1,hi:1,t:"In Frankrijk is de oogst heel slecht.",w:"1787–1788"},
+ {a:"a23_2",lo:2,hi:2,t:"De broodprijzen stijgen sterk; veel stedelingen kunnen geen eten meer betalen.",w:"1788"},
+ {a:"a23_2",lo:3,hi:3,t:"Lodewijk XVI besluit de edelen veel meer belasting te laten betalen.",w:"1788"},
+ {a:"a23_2",lo:4,hi:4,t:"De edelen protesteren en eisen dat de Staten-Generaal om goedkeuring wordt gevraagd.",w:"1788"},
+ {a:"a23_2",lo:5,hi:5,t:"De bewoners van alle gemeenten schrijven hun klachten en wensen op in Cahiers.",w:"1789"},
+ {a:"a23_2",lo:6,hi:6,t:"De afgevaardigden nemen de Cahiers mee naar de Staten-Generaal.",w:"1789"},
+ {a:"a24_c1",lo:8,hi:8,t:"De Derde Stand roept zichzelf uit tot Nationale Vergadering.",w:"juni 1789"},
+ {a:"a24_c1",lo:9,hi:9,t:"De koning laat de vergaderzaal afsluiten; de afgevaardigden vergaderen in een kaatsbaan.",w:"juni 1789"},
+ {a:"a24_c1",lo:10,hi:10,t:"De koning beveelt de edelen en hoge geestelijken mee te doen aan de Nationale Vergadering.",w:"juni 1789"},
+ {a:"a24_c1",lo:11,hi:11,t:"De koning laat troepen naar de rand van Parijs komen.",w:"juli 1789"},
+ {a:"a24_c2",lo:12,hi:12,t:"Arme Parijzenaars bestormen de Bastille.",w:"14 juli 1789"},
+ {a:"a24_c2",lo:13,hi:14,t:"Veel edelen vluchten het land uit.",w:"1789, na de val van de Bastille"},
+ {a:"a24_c3",lo:13,hi:14,t:"Boeren plunderen in paniek de landgoederen van edelen.",w:"zomer 1789"},
+ {a:"a24_c3",lo:15,hi:15,t:"De adel moet afstand doen van zijn voorrechten.",w:"nacht van 4 op 5 augustus 1789"},
+ {a:"a24_1",lo:16,hi:16,t:"De Nationale Vergadering neemt de Verklaring van de Rechten van de Mens en de Burger aan.",w:"26 augustus 1789"},
+ {a:"a24_c3",lo:16,hi:17,t:"De koning moet met zijn gezin van Versailles naar Parijs verhuizen.",w:"1789"},
+ {a:"a24_1",lo:18,hi:18,t:"De Kerk verliest haar grondbezit en geestelijken krijgen een salaris van de regering.",w:"rond 1790"},
+ {a:"a24_1",lo:19,hi:20,t:"De nieuwe grondwet is gereed.",w:"1791"},
+ {a:"a24_2",lo:19,hi:20,t:"De koning probeert met zijn gezin naar het buitenland te vluchten.",w:"1791"},
+ {a:"a24_2",lo:21,hi:21,t:"Frankrijk verklaart Oostenrijk de oorlog.",w:"april 1792"},
+ {a:"a24_2",lo:22,hi:22,t:"Pruisische en Oostenrijkse troepen vallen Frankrijk binnen.",w:"1792"},
+ {a:"a24_2",lo:23,hi:23,t:"Revolutionairen bestormen het paleis; de koning en zijn gezin worden gevangengenomen.",w:"1792"},
+ {a:"a24_2",lo:24,hi:24,t:"De koning wordt afgezet en Frankrijk wordt een republiek.",w:"september 1792"},
+ {a:"a24_7",lo:21,hi:24,t:"De Marseillaise ontstaat.",w:"1792"},
+ {a:"a24_2",lo:25,hi:25,t:"Lodewijk XVI wordt terechtgesteld.",w:"21 januari 1793"},
+ {a:"a24_2",lo:26,hi:26,t:"Ook Engeland, de Republiek, Spanje, Portugal en Zweden keren zich tegen Frankrijk.",w:"begin 1793"},
+ {a:"a24_4",lo:27,hi:27,t:"80.000 gewapende Parijzenaars omsingelen het parlement; de radicalen krijgen de meerderheid.",w:"juni 1793"},
+ {a:"a24_6",lo:28,hi:28,t:"Frankrijk voert als eerste land de algemene dienstplicht in.",w:"augustus 1793"},
+ {a:"a24_5",lo:28,hi:30,t:"Marie Antoinette sterft onder de guillotine.",w:"1793 (tijdens de Terreur)"},
+ {a:"a24_8",lo:31,hi:31,t:"Robespierre en zijn aanhangers worden geëxecuteerd.",w:"juli 1794"},
+ {a:"a24_7",lo:32,hi:33,t:"De Marseillaise wordt het Franse volkslied.",w:"1795"},
+ {a:"a25_1",lo:32,hi:33,t:"Vijf directeuren krijgen de leiding over Frankrijk: het Directoire begint.",w:"1795"},
+ {a:"a25_1",lo:32,hi:34,t:"Napoleon slaat als jonge officier een opstand van de adel neer.",w:"tijdens het Directoire"},
+ {a:"a25_1",lo:35,hi:35,t:"Napoleon neemt met steun van zijn troepen zelf de macht in handen.",w:"1799"},
+ {a:"a25_2",lo:37,hi:37,t:"De Code Napoléon wordt ingevoerd.",w:"1804"},
+ {a:"a25_3",lo:38,hi:38,t:"Napoleon wordt verslagen en op Elba gevangengezet.",w:"1814"},
+ {a:"a25_3",lo:39,hi:39,t:"Napoleon ontsnapt en is korte tijd weer heerser van Frankrijk.",w:"1815"},
+ {a:"a25_3",lo:40,hi:40,t:"Napoleon wordt bij Waterloo voor de laatste keer verslagen.",w:"1815"}
+];
+
+/* ============ HULPFUNCTIES ============ */
+const $=s=>document.querySelector(s);
+const app=$("#app");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const KEY="fr-rev-oefen-v1";
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}};
+const save=d=>{try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}};
+
+function norm(s){
+ s=String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+ s=s.replace(/(\d)[.](\d{3})(?!\d)/g,"$1$2").replace(/(\d),(\d)/g,"$1.$2");
+ s=s.replace(/[%'’‘"“”!?;:()]/g," ").replace(/-/g," ").replace(/(?<!\d)\.|\.(?!\d)/g," ").replace(/,/g," ");
+ s=s.replace(/\s+/g," ").trim();
+ s=s.replace(/^(de|het|een|the) (?=\S)/,"");
+ return s;
+}
+function lev(a,b){const m=a.length,n=b.length;let p=Array.from({length:n+1},(_,i)=>i);for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
+function check(given,answers){
+ const g=norm(given);if(!g)return {ok:false};
+ for(const a of answers){if(norm(a)===g)return {ok:true,exact:true}}
+ for(const a of answers){const t=norm(a);if(/\d/.test(t))continue;const tol=t.length>=9?2:t.length>=5?1:0;if(tol&&lev(g,t)<=tol)return {ok:true,exact:false,best:a}}
+ return {ok:false};
+}
+const nice=a=>a.charAt(0).toUpperCase()+a.slice(1);
+const src=al=>{const A=AL[al];return `§${A.p}, blz. ${A.blz} — ${esc(A.t)}`};
+const nonOv=(e,f)=>e.hi<f.lo||f.hi<e.lo;
+
+/* ============ RONDE SAMENSTELLEN ============ */
+const state={pars:["2.3"],len:"30",types:{kennis:true,inzicht:true},mode:"mix",name:""};
+const MODES={kennis:{t:"Oefen kennisvragen",d:"Weet je de feiten? Begrippen, namen, jaartallen en de volgorde van gebeurtenissen.",ex:"Voorbeeld: “De periode van massale executies noemen we de ___.”"},inzicht:{t:"Oefen inzichtvragen",d:"Snap je hoe het zit? Waarom iets gebeurde, wat oorzaak en gevolg is, verbanden en stellingen.",ex:"Voorbeeld: “Waarom keerde de Terreur zich uiteindelijk tegen Robespierre zelf?”"},mix:{t:"Gemengde toetsronde",d:"Half kennis, half inzicht, net als op de toets.",ex:"Gebruik deze als laatste check voor de toets."}};
+let R=null;
+const kindOf=it=>it.ins?"inzicht":"kennis";
+
+function alsOf(it){return it.type==="order2"?[it.e1.a,it.e2.a]:it.type==="seq"?it.items.map(e=>e.a):it.type==="sort"?it.items.map(x=>x[2]):[it.a]}
+function makePairs(evs,alSet){const out=[];for(let i=0;i<evs.length;i++)for(let j=i+1;j<evs.length;j++){const e=evs[i],f=evs[j];if(!nonOv(e,f))continue;if(alSet&&!alSet.has(e.a)&&!alSet.has(f.a))continue;out.push(Math.random()<.5?{type:"order2",e1:e,e2:f}:{type:"order2",e1:f,e2:e})}return out}
+function makeSeq(evs,alSet,k){
+ const base=alSet?evs.filter(e=>alSet.has(e.a)):evs;if(base.length<1)return null;
+ for(let t=0;t<80;t++){const first=base[Math.floor(Math.random()*base.length)];const pick=[first];for(const e of shuffle(evs)){if(pick.length>=k)break;if(pick.every(p=>nonOv(p,e)))pick.push(e)}if(pick.length>=3)return {type:"seq",items:pick.sort((a,b)=>a.lo-b.lo)}}
+ return null;
+}
+function pickCover(list,k,covered){
+ list=shuffle(list);const out=[];
+ while(out.length<k&&list.length){let i=list.findIndex(x=>alsOf(x).some(a=>!covered.has(a)));if(i<0)i=0;const x=list.splice(i,1)[0];out.push(x);alsOf(x).forEach(a=>covered.add(a))}
+ return out;
+}
+function pools(alSet){
+ const pars=state.pars,T=state.types;
+ const inP=a=>pars.includes(AL[a].p)&&(!alSet||alSet.has(a));
+ const evs=EV.filter(e=>pars.includes(AL[e.a].p));
+ const K={fill:[],chain:[],pairs:[],evs},Iz={chain:[],sort:[],causal:[]};
+ if(T.kennis){K.fill=Q.filter(q=>q.type==="fill"&&inP(q.a));K.chain=Q.filter(q=>q.type==="chain"&&!q.ins&&inP(q.a));K.pairs=makePairs(evs,alSet)}
+ if(T.inzicht){
+  Iz.chain=Q.filter(q=>q.type==="chain"&&q.ins&&inP(q.a));
+  Iz.sort=SORTS.map(s=>({type:"sort",ins:true,q:s.q,cats:s.cats,items:s.items.filter(x=>pars.includes(AL[x[2]].p))})).filter(s=>s.items.length>=4&&new Set(s.items.map(x=>x[1])).size>=2&&(!alSet||s.items.some(x=>alSet.has(x[2]))));
+  Iz.causal=CAUSAL.filter(c=>c.items.every(e=>pars.includes(AL[e.a].p))&&(!alSet||c.items.some(e=>alSet.has(e.a))));
+ }
+ return {K,Iz,alSet};
+}
+function buildRound(alSet){
+ const {K,Iz}=pools(alSet),np=state.pars.length;
+ let items=[];
+ if(state.len==="all"){
+  items=K.fill.concat(K.chain,shuffle(K.pairs).slice(0,12*np),Iz.chain,Iz.sort,Iz.causal);
+  if(K.pairs.length)for(let i=0;i<2*np;i++){const s=makeSeq(K.evs,alSet,4);if(s)items.push(s)}
+  return shuffle(items);
+ }
+ const n=+state.len,both=state.types.kennis&&state.types.inzicht;
+ const nI=both?Math.round(n/2):state.types.inzicht?n:0,nK=n-nI;
+ const cov=new Set();
+ // inzicht: 55% waarom/stelling/verband, 25% indelen, 20% oorzaak-gevolg
+ let qs=Math.min(Math.round(nI*.25),Iz.sort.length*2),qc=Math.min(Math.round(nI*.2),Iz.causal.length);
+ const sorts=[];for(let i=0;i<qs;i++){const s=pickCover(Iz.sort,1,cov)[0];if(s)sorts.push(s)}
+ const caus=pickCover(Iz.causal,qc,cov);
+ const ich=pickCover(Iz.chain,nI-sorts.length-caus.length,cov);
+ // kennis: 50% invul, 25% opvolg, 25% tijdlijn
+ const kTarget=nK+(nI-sorts.length-caus.length-ich.length);
+ let qf=Math.round(kTarget*.5),qk=Math.round(kTarget*.25);
+ const f=pickCover(K.fill,qf,cov),c=pickCover(K.chain,qk,cov);
+ let rest=kTarget-f.length-c.length;const chrono=[];
+ if(K.pairs.length&&rest>0){const nSeq=Math.min(Math.max(1,Math.round(rest/4)),rest);for(let i=0;i<nSeq;i++){const s=makeSeq(K.evs,alSet,4);if(s)chrono.push(s)}chrono.push(...pickCover(K.pairs,rest-chrono.length,cov))}
+ items=sorts.concat(caus,ich,f,c,chrono);
+ if(items.length<n){const used=new Set(items);const extra=shuffle(K.fill.concat(K.chain,Iz.chain)).filter(x=>!used.has(x));items=items.concat(extra.slice(0,n-items.length))}
+ return shuffle(items);
+}
+
+/* ============ STARTSCHERM ============ */
+function home(){
+ R=null;const P=load();
+ const parCard=p=>{const als=Object.keys(AL).filter(a=>AL[a].p===p.id);
+  const nK=Q.filter(q=>!q.ins&&AL[q.a].p===p.id).length,nE=EV.filter(e=>AL[e.a].p===p.id).length;
+  const nI=Q.filter(q=>q.ins&&AL[q.a].p===p.id).length+SORTS.filter(s=>s.items.filter(x=>AL[x[2]].p===p.id).length>=4).length+CAUSAL.filter(c=>AL[c.items[0].a].p===p.id).length;
+  const mast=als.filter(a=>P[a]&&P[a].t>=3&&P[a].c/P[a].t>=.8).length;
+  return `<button class="pc" data-par="${p.id}" aria-pressed="${state.pars.length===1&&state.pars[0]===p.id}"><b>§ ${p.id}</b><span>${esc(p.t)}</span><small>${p.blz} · ${nK} kennisvragen + tijdlijn (${nE}) · ${nI} inzichtvragen</small><small>Beheerst: ${mast} van ${als.length} alinea's</small><span class="meter"><i style="width:${Math.round(mast/als.length*100)}%"></i></span></button>`};
+ const all=state.pars.length===3;
+ app.innerHTML=`
+ <p class="lead">Kies een paragraaf, kies hoe lang je wilt oefenen en start. Er zijn twee soorten vragen: <b>kennisvragen</b> (weet je het?) en <b>inzichtvragen</b> (snap je het?). Je kunt ze apart oefenen of gemengd, zoals op de toets. Na afloop zie je per alinea (met bladzijde) wat je al beheerst en wat je beter moet leren.</p>
+ <div class="cards">${PARS.map(parCard).join("")}
+ <button class="pc" data-par="all" aria-pressed="${all}"><b>Alles</b><span>§2.3 t/m §2.5</span><small>Ook vragen die verbanden leggen tussen de paragrafen</small></button></div>
+ <h3 style="font-size:24px;margin:0 0 10px">Wat wil je oefenen?</h3>
+ <div class="modes">${Object.entries(MODES).map(([k,m])=>`<button class="md ${k}" data-m="${k}" aria-pressed="${state.mode===k}"><b>${m.t}</b><span>${m.d}</span><small>${m.ex}</small></button>`).join("")}</div>
+ <div class="opts">
+  <fieldset><legend>Hoeveel vragen?</legend>
+   ${[["15","Korte ronde · 15"],["30","Normale ronde · 30"],["50","Lange ronde · 50"],["all","Alle vragen"]].map(([v,l])=>`<label class="ch"><input type="radio" name="len" value="${v}" ${state.len===v?"checked":""}> ${l}</label>`).join("")}
+  </fieldset>
+
+  <fieldset><legend>Je naam (komt op je uitslag)</legend><input class="name" id="nm" value="${esc(state.name)}" autocomplete="off" placeholder="Voornaam en klas"></fieldset>
+ </div>
+ <button id="go">Start</button>
+ <details class="prog"><summary>Mijn voortgang per alinea (op dit apparaat)</summary>
+  ${PARS.map(p=>`<h3 style="margin:14px 0 6px;font-size:20px">§ ${p.id} ${esc(p.t)}</h3>`+Object.keys(AL).filter(a=>AL[a].p===p.id).map(a=>{const s=P[a];const pc=s&&s.t?Math.round(s.c/s.t*100):null;const col=pc==null?"var(--line)":pc>=80?"var(--ok)":pc>=50?"var(--mid)":"var(--bad)";return `<div class="prow"><span>${esc(AL[a].t)} <small style="color:var(--mute)">blz. ${AL[a].blz}</small></span><span class="meter"><i style="width:${pc||0}%;background:${col}"></i></span><span>${pc==null?"–":pc+"%"}</span></div>`}).join("")).join("")}
+  <p><button class="ghost" id="wipe">Voortgang wissen</button></p>
+ </details>`;
+ app.querySelectorAll(".pc").forEach(b=>b.onclick=()=>{state.pars=b.dataset.par==="all"?PARS.map(p=>p.id):[b.dataset.par];home()});
+ app.querySelectorAll("input[name=len]").forEach(r=>r.onchange=()=>state.len=r.value);
+ app.querySelectorAll(".md").forEach(b=>b.onclick=()=>{state.mode=b.dataset.m;state.types={kennis:state.mode!=="inzicht",inzicht:state.mode!=="kennis"};app.querySelectorAll(".md").forEach(x=>x.setAttribute("aria-pressed",x===b))});
+ $("#nm").oninput=e=>state.name=e.target.value;
+ $("#go").onclick=()=>{if(!state.types.kennis&&!state.types.inzicht){state.types.kennis=state.types.inzicht=true}start(null)};
+ $("#wipe").onclick=e=>{if(e.target.dataset.sure){save({});home()}else{e.target.dataset.sure=1;e.target.textContent="Zeker weten? Klik nog een keer"}};
+}
+
+/* ============ QUIZ ============ */
+function start(alSet){
+ const items=buildRound(alSet);
+ if(!items.length){app.innerHTML=`<p>Er zijn geen vragen voor deze keuze.</p><button id="back">Terug</button>`;$("#back").onclick=home;return}
+ R={items,idx:0,log:[],alSet};show();
+}
+function startWith(items,alSet){R={items:shuffle(items),idx:0,log:[],alSet,retry:true};show()}
+const HINT={"Invulvraag":"Kennis: vul het juiste begrip, de naam of het jaartal in.","Opvolgvraag":"Kennis: twee vragen na elkaar over dezelfde feiten.","Vroeger of later?":"Kennis: weet je in welke volgorde het gebeurde?","Zet in de goede volgorde":"Kennis: weet je in welke volgorde het gebeurde?","Waarom?":"Inzicht: leg uit waarom iets gebeurde. Het antwoord staat niet letterlijk in één zin.","Stelling":"Inzicht: beoordeel of de stelling klopt en kies het argument dat erbij hoort.","Verband leggen":"Inzicht: verbind stof uit verschillende alinea's of paragrafen met elkaar.","Bron bekijken":"Inzicht: wat wil de maker van de afbeelding laten zien, en waarom?","Oorzaak en gevolg":"Inzicht: welke gebeurtenis leidde tot welke?","Indelen":"Inzicht: herken bij welke groep, oorzaak of periode iets hoort."};
+function show(){
+ const it=R.items[R.idx];
+ const lab=it.type==="fill"?"Kennis · Invulvraag":it.type==="order2"?"Kennis · Vroeger of later?":it.type==="sort"?"Inzicht · Indelen":it.type==="seq"?(it.ins?"Inzicht · Oorzaak en gevolg":"Kennis · Zet in de goede volgorde"):it.ins?"Inzicht · "+it.lab:"Kennis · Opvolgvraag";
+ const cls=it.ins?"ins":(it.type==="order2"||it.type==="seq")?"chrono":"";
+ const pts=R.log.filter(l=>l.ok&&!l.part&&!l.dupOf).length;
+ app.innerHTML=`<div class="top"><span>Vraag ${R.idx+1} van ${R.items.length}</span><span>${pts} punt${pts===1?"":"en"} goed</span><button class="ghost" id="stop">Stoppen en uitslag zien</button></div>
+ <div class="bar"><i style="width:${R.idx/R.items.length*100}%"></i></div>
+ <span class="tag ${cls}">${lab}</span><p class="hint">${HINT[lab.split(" · ")[1]]||""}</p><div id="q"></div><div id="nx"></div>`;
+ $("#stop").onclick=()=>results();
+ const q=$("#q");
+ if(it.type==="fill"||it.type==="chain")runSteps(q,it,0);
+ else if(it.type==="order2")order2(q,it);
+ else if(it.type==="sort")sortQ(q,it);
+ else seq(q,it);
+}
+function nextBtn(){
+ const last=R.idx===R.items.length-1;
+ $("#nx").innerHTML=`<button class="next" id="nb">${last?"Bekijk je uitslag":"Volgende vraag"} →</button>`;
+ const b=$("#nb");b.focus({preventScroll:true});b.onclick=()=>{if(last)results();else{R.idx++;show();window.scrollTo({top:0})}};
+}
+function fbBox(cls,head,body,al){return `<div class="fb ${cls}"><strong>${head}</strong>${body?`<div>${body}</div>`:""}<div class="src">Bron: ${src(al)}</div></div>`}
+function gapText(q){return esc(q).replace("___",'<span class="gap"></span>')}
+
+function runSteps(box,it,i){
+ const st=it.steps[i],multi=it.steps.length>1,k=kindOf(it);
+ box.querySelectorAll(".step").forEach(s=>s.classList.remove("cur"));
+ const d=document.createElement("div");d.className="step cur";
+ d.innerHTML=(multi?`<div class="stepn">${i===0?"Vraag":"Opvolgvraag "+i}</div>`:"")+`<h2 class="qtext">${gapText(st.q)}</h2><div class="body"></div><div class="out"></div>`;
+ box.appendChild(d);
+ const done=(ok,given,right,cls,head)=>{
+  R.log.push({ix:R.idx,al:it.a,ok,q:st.q,given,right,k});
+  d.querySelector(".out").innerHTML=fbBox(cls,head,(ok?"":`Goed antwoord: <b>${esc(right)}</b>`)+(st.ex?`<div style="margin-top:4px">${esc(st.ex)}</div>`:""),it.a);
+  if(i<it.steps.length-1){$("#nx").innerHTML=`<button class="next" id="nb">Opvolgvraag →</button>`;const b=$("#nb");b.focus({preventScroll:true});b.onclick=()=>{$("#nx").innerHTML="";runSteps(box,it,i+1)}}
+  else nextBtn();
+ };
+ const body=d.querySelector(".body");
+ if(st.k==="fill"){
+  body.innerHTML=`<div class="row"><input class="ans" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Jouw antwoord"><button class="ck">Controleer</button><button class="ghost dk">Weet ik niet</button></div>`;
+  const inp=body.querySelector("input"),ck=body.querySelector(".ck"),dk=body.querySelector(".dk");
+  inp.focus({preventScroll:i===0});
+  const finish=give=>{
+   const v=give?"":inp.value.trim();if(!give&&!v){inp.focus();return}
+   inp.disabled=ck.disabled=dk.disabled=true;
+   const r=give?{ok:false}:check(v,st.ans);const right=nice(st.ans[0]);
+   if(r.ok&&r.exact)done(true,v,right,"ok","Goed!");
+   else if(r.ok)done(true,v,right,"mid",`Goed gerekend — let op de spelling: ${esc(nice(r.best))}`);
+   else done(false,give?"(weet ik niet)":v,right,"bad",give?"Geen probleem, onthoud deze:":"Helaas, niet goed.");
+  };
+  ck.onclick=()=>finish(false);dk.onclick=()=>finish(true);
+  inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();finish(false)}};
+ }else{
+  const tf=st.opts.length===2&&["Juist","Onjuist"].includes(st.opts[0]);
+  const opts=(tf?st.opts.slice().sort((a,b)=>a==="Juist"?-1:1):shuffle(st.opts)).map(t=>({t,ok:t===st.opts[0]}));
+  body.innerHTML=`<div class="mc${tf?" tf":""}">${opts.map((o,j)=>`<button data-j="${j}">${esc(o.t)}</button>`).join("")}</div>`;
+  const bs=[...body.querySelectorAll("button")];
+  bs.forEach(b=>b.onclick=()=>{const o=opts[+b.dataset.j];bs.forEach((x,j)=>{x.disabled=true;if(opts[j].ok)x.classList.add("right")});if(!o.ok)b.classList.add("wrong");done(o.ok,o.t,st.opts[0],o.ok?"ok":"bad",o.ok?"Goed!":"Helaas, niet goed.")});
+ }
+}
+function order2(box,it){
+ const {e1,e2}=it;const right=e1.hi<e2.lo?"vroeger":"later";
+ box.innerHTML=`<h2 class="qtext">Gebeurde dit vroeger of later dan de andere gebeurtenis?</h2>
+ <div class="ev">${esc(e1.t)}</div><div style="margin:-4px 0 8px;color:var(--mute);font-weight:700">…vroeger of later dan:</div><div class="ev ref">${esc(e2.t)}</div>
+ <div class="vl"><button data-v="vroeger">Vroeger</button><button data-v="later">Later</button></div><div class="out"></div>`;
+ const bs=[...box.querySelectorAll(".vl button")];
+ bs.forEach(b=>b.onclick=()=>{
+  const ok=b.dataset.v===right;bs.forEach(x=>{x.disabled=true});
+  const qtxt=`Was "${e1.t}" vroeger of later dan "${e2.t}"?`;
+  [...new Set([e1.a,e2.a])].forEach((a,j)=>R.log.push({ix:R.idx,al:a,ok,q:qtxt,given:b.dataset.v,right,k:"kennis",dupOf:j>0}));
+  box.querySelector(".out").innerHTML=fbBox(ok?"ok":"bad",ok?"Goed!":`Helaas: het was ${right}.`,`<div>${esc(e1.t)} <b>(${esc(e1.w)})</b></div><div>${esc(e2.t)} <b>(${esc(e2.w)})</b></div>`,e1.a);
+  nextBtn();
+ });
+}
+function seq(box,it){
+ const order=[];const mixed=shuffle(it.items),k=kindOf(it);
+ box.innerHTML=`<h2 class="qtext">${esc(it.q||"Tik de gebeurtenissen aan in de volgorde waarin ze gebeurden (eerste eerst).")}</h2>${it.q?`<p style="margin:-8px 0 12px;color:var(--mute)">Tik eerst de oorzaak aan, dan het gevolg, en zo verder.</p>`:""}
+ <div class="seqsrc">${mixed.map((e,j)=>`<button data-j="${j}">${esc(e.t)}</button>`).join("")}</div>
+ <div style="font-weight:700;margin-bottom:4px">Jouw volgorde <small style="color:var(--mute);font-weight:400">(tik op een regel om hem terug te zetten)</small></div><ol class="seq"></ol>
+ <button class="ck" disabled>Controleer</button><div class="out"></div>`;
+ const ol=box.querySelector("ol"),ck=box.querySelector(".ck"),src_=[...box.querySelectorAll(".seqsrc button")];
+ const draw=()=>{ol.innerHTML=order.map(j=>`<li data-j="${j}">${esc(mixed[j].t)}</li>`).join("");src_.forEach((b,j)=>{b.classList.toggle("used",order.includes(j));b.disabled=order.includes(j)});ck.disabled=order.length!==mixed.length;
+  ol.querySelectorAll("li").forEach(li=>li.onclick=()=>{if(ck.dataset.done)return;order.splice(order.indexOf(+li.dataset.j),1);draw()})};
+ src_.forEach(b=>b.onclick=()=>{order.push(+b.dataset.j);draw()});
+ ck.onclick=()=>{
+  ck.dataset.done=1;ck.disabled=true;src_.forEach(b=>b.disabled=true);
+  const placed=order.map(j=>mixed[j]);let allOk=true;
+  placed.forEach((e,p)=>{const ri=it.items.indexOf(e);const ok=ri===p;if(!ok)allOk=false;R.log.push({ix:R.idx,al:e.a,ok,k,part:true,custom:`${it.ins?"Oorzaak-gevolg":"Volgorde"}: "${e.t}" zette je op plek ${p+1}, maar hij hoort op plek ${ri+1}.`})});
+  R.log.push({ix:R.idx,al:null,ok:allOk,k,whole:true});
+  ol.querySelectorAll("li").forEach((li,p)=>li.classList.add(it.items.indexOf(placed[p])===p?"right":"wrong"));
+  box.querySelector(".out").innerHTML=fbBox(allOk?"ok":"bad",allOk?"Helemaal goed!":"Niet helemaal goed. De juiste volgorde is:",`<ol style="margin:6px 0 0;padding-left:22px">${it.items.map(e=>`<li>${esc(e.t)}${e.w?` <b>(${esc(e.w)})</b>`:""}</li>`).join("")}</ol>`,it.items[0].a);
+  nextBtn();
+ };
+}
+function sortQ(box,it){
+ const rows=shuffle(it.items).slice(0,6),cats=it.cats.map((c,i)=>({c,i})).filter(x=>it.items.some(y=>y[1]===x.i));
+ const pick={};
+ box.innerHTML=`<h2 class="qtext">${esc(it.q)}</h2><p style="margin:-8px 0 12px;color:var(--mute)">Kies bij elke uitspraak de goede groep.</p>
+ <div class="srt">${rows.map((r,j)=>`<div class="sr" data-j="${j}"><div class="st">${esc(r[0])}</div><div class="sc">${cats.map(x=>`<button data-c="${x.i}">${esc(x.c)}</button>`).join("")}</div><div class="sf"></div></div>`).join("")}</div>
+ <button class="ck" disabled>Controleer</button><div class="out"></div>`;
+ const ck=box.querySelector(".ck");
+ box.querySelectorAll(".sr").forEach(row=>{const j=+row.dataset.j;row.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(ck.dataset.done)return;pick[j]=+b.dataset.c;row.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));ck.disabled=Object.keys(pick).length!==rows.length})});
+ ck.onclick=()=>{
+  ck.dataset.done=1;ck.disabled=true;let good=0;
+  box.querySelectorAll(".sr").forEach(row=>{const j=+row.dataset.j,r=rows[j],ok=pick[j]===r[1];if(ok)good++;
+   row.classList.add(ok?"right":"wrong");row.querySelectorAll("button").forEach(x=>x.disabled=true);
+   if(!ok)row.querySelector(".sf").textContent="Goed: "+it.cats[r[1]];
+   R.log.push({ix:R.idx,al:r[2],ok,k:"inzicht",part:true,custom:`Indelen: "${r[0]}" hoort bij <b>${esc(it.cats[r[1]])}</b>, jij koos ${esc(it.cats[pick[j]])}.`,html:true})});
+  const allOk=good===rows.length;R.log.push({ix:R.idx,al:null,ok:allOk,k:"inzicht",whole:true});
+  box.querySelector(".out").innerHTML=fbBox(allOk?"ok":good>=rows.length-1?"mid":"bad",`${good} van ${rows.length} goed ingedeeld.`,allOk?"":"Kijk bij de rode regels wat het goede antwoord is en waarom het daarbij hoort.",rows[0][2]);
+  nextBtn();
+ };
+}
+
+/* ============ UITSLAG ============ */
+function results(){
+ const log=R.log;
+ const wrong=[...new Set(log.filter(l=>!l.ok&&l.ix!=null).map(l=>l.ix))].map(i=>R.items[i]);
+ const scored=log.filter(l=>!l.part&&!l.dupOf);
+ const sc=k=>{const s=scored.filter(l=>l.k===k);return {c:s.filter(l=>l.ok).length,t:s.length}};
+ const SK=sc("kennis"),SI=sc("inzicht");
+ const pts=SK.c+SI.c,max=SK.t+SI.t;
+ const per={};log.filter(l=>l.al).forEach(l=>{const p=per[l.al]=per[l.al]||{c:0,t:0,miss:[],kennis:{c:0,t:0},inzicht:{c:0,t:0}};p.t++;p[l.k].t++;if(l.ok){p.c++;p[l.k].c++}else p.miss.push(l)});
+ const P=load();Object.entries(per).forEach(([a,s])=>{P[a]=P[a]||{c:0,t:0};P[a].c+=s.c;P[a].t+=s.t});save(P);
+ const scope=Object.keys(AL).filter(a=>state.pars.includes(AL[a].p)&&(!R.alSet||R.alSet.has(a)));
+ const pc=a=>per[a].c/per[a].t;
+ const bad=scope.filter(a=>per[a]&&pc(a)<.5),mid=scope.filter(a=>per[a]&&pc(a)>=.5&&pc(a)<.8),ok=scope.filter(a=>per[a]&&pc(a)>=.8),none=scope.filter(a=>!per[a]);
+ const kt=l=>`<span class="kt ${l.k}">${l.k==="inzicht"?"Inzicht":"Kennis"}</span>`;
+ const missItem=l=>l.custom?`<li>${kt(l)}${l.html?l.custom:esc(l.custom)}</li>`:`<li>${kt(l)}${esc(l.q)}<br>Jouw antwoord: <b>${esc(l.given)}</b> · Goed: <b>${esc(l.right)}</b></li>`;
+ const split=s=>[s.kennis.t?`kennis ${s.kennis.c}/${s.kennis.t}`:"",s.inzicht.t?`inzicht ${s.inzicht.c}/${s.inzicht.t}`:""].filter(Boolean).join(" · ");
+ const tip=s=>{const r=x=>x.t?x.c/x.t:null,rk=r(s.kennis),ri=r(s.inzicht);
+  if(rk!=null&&ri!=null&&rk-ri>=.3)return "Je kent de feiten uit deze alinea, maar kunt nog niet goed uitleggen hoe het zit. Vraag jezelf bij het lezen steeds af: wat is de oorzaak, wat is het gevolg, en wie had er belang bij?";
+  if(rk!=null&&ri!=null&&ri-rk>=.3)return "Je snapt hoe het zit, maar de feiten zitten er nog niet goed in. Leer de begrippen, namen en jaartallen uit deze alinea.";
+  if(rk!=null&&ri==null)return "Leer de begrippen, namen en jaartallen uit deze alinea.";
+  if(ri!=null&&rk==null)return "Lees de alinea nog eens en vraag je steeds af: waarom gebeurde dit, en wat was het gevolg?";
+  return "Lees de alinea opnieuw: zowel de feiten als de verbanden zitten er nog niet goed in.";};
+ const card=(a,cls)=>{const s=per[a],A=AL[a];return `<div class="al ${cls}"><span class="pct">${s.c}/${s.t}</span><h3>${esc(A.t)}</h3><div class="meta">§${A.p} · blz. ${A.blz} · ${split(s)}</div><p class="why"><b>Waarom leren:</b> ${esc(A.why)}</p><p class="why"><b>Tip:</b> ${tip(s)}</p><b>Dit ging fout:</b><ul>${s.miss.map(missItem).join("")}</ul></div>`};
+ const mini=a=>{const s=per[a],A=AL[a];return `<div class="mini"><span>${esc(A.t)}</span><span>${s.c}/${s.t}</span><small>§${A.p} · blz. ${A.blz} · ${split(s)}</small></div>`};
+ const wp=x=>scope.length?Math.round(x/scope.length*100):0;
+ const pr=s=>s.t?Math.round(s.c/s.t*100):null;
+ const bar=(lbl,s)=>s.t?`<div class="kb"><span>${lbl}</span><span class="meter"><i style="width:${pr(s)}%;background:${pr(s)>=80?"var(--ok)":pr(s)>=50?"var(--mid)":"var(--bad)"}"></i></span><b>${s.c}/${s.t}</b></div>`:"";
+ let adv="";if(SK.t&&SI.t){const d=pr(SK)-pr(SI);adv=d>=15?"Je kent de feiten beter dan de verbanden. Op de toets is de helft inzicht: oefen extra met de waarom-vragen en de oorzaak-gevolgvragen.":d<=-15?"Je begrijpt de verbanden goed, maar de feitenkennis blijft achter. Leer de begrippen, namen en jaartallen nog eens.":"Je kennis en je inzicht zijn ongeveer even sterk."}
+ const head=[state.name&&esc(state.name),MODES[state.mode].t.replace("Oefen ","").replace(/^./,c=>c.toUpperCase()),state.pars.length===3?"§2.3 t/m §2.5":"§"+state.pars[0],new Date().toLocaleDateString("nl-NL",{day:"numeric",month:"long",year:"numeric"})].filter(Boolean).join(" · ");
+ app.innerHTML=`
+ <h2 style="font-size:clamp(30px,5vw,44px);margin-bottom:6px">Jouw uitslag</h2><p class="lead">${head}</p>
+ <div class="score"><div class="big">${max?Math.round(pts/max*100):0}%</div><div><b>${pts} van ${max} punten goed</b>${bar("Kennis",SK)}${bar("Inzicht",SI)}<div class="sumbar"><i style="width:${wp(ok.length)}%;background:var(--ok)"></i><i style="width:${wp(mid.length)}%;background:var(--mid)"></i><i style="width:${wp(bad.length)}%;background:var(--bad)"></i></div><small style="color:var(--mute)">${ok.length} alinea's beheerst · ${mid.length} bijna · ${bad.length} nog leren${none.length?` · ${none.length} niet gevraagd`:""}</small>${adv?`<p style="margin:8px 0 0">${adv}</p>`:""}</div></div>
+ ${bad.length?`<h3 class="grp">Dit moet je beter leren<small>Lees deze alinea's opnieuw en let vooral op de vragen die fout gingen.</small></h3>${bad.map(a=>card(a,"bad")).join("")}`:""}
+ ${mid.length?`<h3 class="grp">Bijna goed: nog even herhalen<small>Je weet al veel, maar er zitten nog een paar gaten in.</small></h3>${mid.map(a=>card(a,"mid")).join("")}`:""}
+ ${ok.length?`<h3 class="grp">Dit beheers je al<small>Deze stof lijkt goed te zitten. Herhaal hem vlak voor de toets nog één keer.</small></h3>${ok.map(mini).join("")}`:""}
+ ${none.length?`<h3 class="grp">Niet gevraagd in deze ronde<small>Hierover kreeg je nu geen vragen. Doe een langere ronde om ook deze stof te testen.</small></h3>${none.map(a=>`<div class="mini"><span>${esc(AL[a].t)}</span><span style="color:var(--mute)">–</span><small>§${AL[a].p} · blz. ${AL[a].blz}</small></div>`).join("")}`:""}
+<div class="actions">${wrong.length?`<button id="retry">Herhaal mijn foute vragen (${wrong.length})</button>`:""}${bad.length+mid.length?`<button class="${wrong.length?"ghost":""}" id="weak">Oefen mijn zwakke alinea's met nieuwe vragen</button>`:""}<button class="ghost" id="again">Nieuwe ronde</button><button class="ghost" id="hm">Terug naar start</button></div>`;
+ if($("#retry"))$("#retry").onclick=()=>startWith(wrong,R.alSet);
+ if($("#weak"))$("#weak").onclick=()=>start(new Set(bad.concat(mid)));
+ $("#again").onclick=()=>start(R.alSet);$("#hm").onclick=home;
+ window.scrollTo({top:0});
+}
+
+$("#home-link").onclick=home;
+home();
+}
+</script>
+</body>
+</html>
